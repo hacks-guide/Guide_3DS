@@ -31,7 +31,7 @@ If you have a DSpico, you will need to flash it with an ntrboot-compatible firmw
   - The drive should automatically disconnect itself after a few seconds
 - **After the drive has disconnected itself**, disconnect the DSpico from your computer and reinsert the microSD card
   - The hybrid firmware has been successfully flashed
-    :::
+:::
 
 ::: tip
 

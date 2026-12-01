@@ -14,12 +14,12 @@ Ces instructions ne sont valides que pour la page "Installation de boot9strap (s
 
 Si aucune couleur ne brille après avoir appuyé sur "GO GO!":
 
-- Assurez-vous que vous avez correctement défini la date de votre système et [region](/images/screenshots/skaterhax/skater-lang.png)
+- Assurez-vous d'avoir correctement défini la date de votre système et [region](/images/screenshots/skaterhax/skater-lang.png)
 - Assurez-vous qu'aucun autre onglet du navigateur n'est ouvert, puis redémarrez le navigateur et réessayez l'exploit
 
 Si l'écran brille en couleur puis se fige/plante:
 
-- Assurez-vous que vous avez une copie correcte de `arm11code.bin` et `browserhax_hblauncher_ropbin_payload.bin` pour la version et la région de votre console
+- Assurez-vous d'avoir une copie correcte de `arm11code.bin` et `browserhax_hblauncher_ropbin_payload.bin` pour la version et la région de votre console
 - Essayez de réinitialiser les données de votre navigateur :
   1. Lancez le navigateur, puis accédez aux paramètres du navigateur
   2. Faites défiler vers le bas et sélectionnez "Effacer données de sauvegarde" (il peut aussi être nommé "Initialiser les données enregistrées" ou "Vider toutes les données enregistrées")

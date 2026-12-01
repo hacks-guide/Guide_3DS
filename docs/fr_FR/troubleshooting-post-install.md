@@ -12,7 +12,7 @@ Les étapes détaillées ici supposent généralement que votre console dispose 
 
 ### Indicateurs lumineux d'alimentation/de notification
 
-:::details Ma console s'éteint lorsque j'essaie de l'allumer et/ou la DEL de notification affiche une couleur au démarrage
+:::: details My console powers off when I try to turn it on, and/or the notification LED shows a color on boot
 
 Il y a un problème avec votre fichier `boot.firm`. Si vous utilisez [boot9strap 1.4](https://github.com/SciresM/boot9strap/releases/tag/1.4), votre DEL de notification pourrait briller d'une certaine couleur. Cette couleur est utilisée pour diagnostiquer des problèmes concernant votre fichier `boot.firm` sur la carte SD ou la mémoire interne. Sur des versions plus anciennes de boot9strap, la lumière bleue s'éteindra presque immédiatement quand vous essaierez d'allumer votre console.
 
@@ -26,7 +26,13 @@ Vous pouvez obtenir un nouveau fichier `boot.firm` en téléchargeant la [derni�
 
 Si vous entendez un "bruit de claquement", éventuellement accompagné d'un rétroéclairage allumé pendant une fraction de seconde, il y a un problème matériel avec votre appareil (tel qu'un câble de rétroéclairage déconnecté). Vous pourrez peut-être faire démarrer votre console en la tenant à certains angles.
 
+::: warning
+
+If your console began to show a magenta or red notification LED on boot out of the blue (i.e., you did not make any changes to `boot.firm`), it may be a sign of hardware (RAM) failure. You can check for RAM failure by following the instructions [here](https://wiki.hacks.guide/wiki/3DS:Hardware_test).
+
 :::
+
+
 
 :::details Ma console est bloquée sur un écran noir avec la lumière d'alimentation allumée en bleu fixe
 
@@ -80,15 +86,17 @@ Les gestionnaires d'exceptions ARM11 sont désactivés ou le custom firmware n'e
 
 :::details Le menu HOME ne contient pas les applications installées
 
-Cela peut être causé par diverses raisons, mais probablement parce que votre carte SD n'est pas lue par le système.
-Vous pouvez vérifier si votre carte SD est lue en maintenant SELECT au démarrage et en vérifiant le texte jaune sur l'écran du bas ; s'il dit « Booted from CTRNAND via B9S », alors votre console démarre à partir de la mémoire interne et non à partir de la carte SD.
-Si c'est le cas, essayez les étapes ci-dessous, qui sont listées du plus simple au plus difficile :
+This can have multiple causes: most likely your SD card is not being read, you recently attempted to delete an application from System Settings, or the title database was corrupted.
+
+Vous pouvez vérifier si votre carte SD est lue en maintenant SELECT au démarrage et en vérifiant le texte jaune sur l'écran du bas ; s'il dit « Booted from CTRNAND via B9S », alors votre console démarre à partir de la mémoire interne et non à partir de la carte SD. Si c'est le cas, essayez les étapes ci-dessous, qui sont listées du plus simple au plus difficile :
 
 1. Éteignez votre console, retirez la carte SD, réinsérez-la, puis allumez votre console
 2. Éteignez votre console, retirez la carte SD, insérez-la dans votre PC, téléchargez la dernière version de [Luma3DS](https://github.com/LumaTeam/Luma3DS/releases/latest), extrayez le fichier `boot.firm` de l'archive `Luma3DS.zip` et placez-le à la racine de votre carte SD (en remplaçant n'importe quel fichier existant)
 3. Éteignez votre console, retirez la carte SD, insérez-la dans votre PC et reformatez votre carte SD en suivant le guide correspondant au système d'exploitation de votre ordinateur : [Windows](formatting-sd-(windows)), [macOS](formatting-sd-(mac)), [Linux](formatting-sd-(linux)) _(cela effacera les données de votre carte SD)_
 4. Vérifiez si votre carte SD comporte des erreurs en suivant le guide suivant le système d'exploitation de votre ordinateur : [Windows](h2testw-(windows)), [Linux](f3-(linux)), [macOS](f3xswift-(mac)). Si votre carte SD est marquée comme défectueuse, vous devrez remplacer votre carte SD
 5. Il est possible que votre port carte SD soit cassé. Rejoignez [le Discord de Nintendo Homebrew](https://discord.gg/MWxPgEp) pour obtenir une aide approfondie
+
+If you instead see "Booted from SD via B9S", your console is reading the SD card and your HOME Menu issues are likely caused by something else. For more information, follow this [wiki page](https://wiki.hacks.guide/wiki/3DS:Missing_Titles).
 
 :::
 

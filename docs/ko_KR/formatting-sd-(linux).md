@@ -12,37 +12,44 @@
 
 :::
 
+::: warning
+
+Formatting an SD card will remove all of its contents. If you have files that you wish to keep, back them up to your computer before following these instructions.
+
+:::
+
 ::: info
 
-Several Linux distributions may provide more user-friendly methods for formatting SD cards than this guide provides, some of which can be [found here](https://wiki.hacks.guide/wiki/Formatting_an_SD_card/Linux). In particular, if you are on SteamOS (e.g. Steam Deck, Steam Machine), check out the [Formatting SD (KDE Partition Manager)](formatting-sd-(kde)) page.
+Several Linux distributions provide more user-friendly methods for formatting SD cards than this guide provides, some of which can be [found here](https://wiki.hacks.guide/wiki/Formatting_an_SD_card/Linux). In particular, if you are on SteamOS (e.g. Steam Deck, Steam Machine), check out the [Formatting SD (KDE Partition Manager)](formatting-sd-(kde)) page.
 
 :::
 
 ## 진행 방법
 
-1. SD 카드를 컴퓨터에 삽입해 주세요
-2. If the SD card has any files and folders on it, copy everything to a folder on your computer
-3. Eject your SD card from your computer
-4. Linux 터미널을 시작해 주세요
-5. `watch "lsblk"`를 입력해 주세요
-6. SD 카드를 컴퓨터에 삽입해 주세요
-7. 출력값을 확인해 주세요. 아래와 같이 보일 것입니다:
+1. Make sure your SD card is **not** inserted
+2. Open a Terminal window, type `watch lsblk`, then press Enter
+3. Insert the SD card and watch for a new device appearing in lsblk
+4. Observe the output for the new device. 아래와 같이 보일 것입니다:
+
    ```
    NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
-   mmcblk0     179:0    0   3,8G  0 disk
-   └─mmcblk0p1 179:1    0   3,7G  0 part /run/media/user/FFFF-FFFF
+   mmcblk0     179:0    0   29.7G  0 disk
+   └─mmcblk0p1 179:1    0   29.5G  0 part /run/media/user/FFFF-FFFF
    ```
-8. 장치 이름을 기록해 두세요. 위 예시에서는 `mmcblk0p1`입니다.
-   - `RO` 값이 1이라면, 잠금 슬라이드가 내려가 있지는 않은지 확인해 주세요
-9. CTRL + C 를 입력해 메뉴를 닫으세요
-10. SD 카드 포멧을 위해 다음을 실행하세요:
-    - 2GB 이하: `sudo mkfs.fat /dev/(device name from above) -s 64 -F 16`
-      - 이것은 32KB 클러스터 크기를 가진 FAT16 파티션을 SD카드에 생성합니다
-    - 4GB - 128GB: `sudo mkfs.fat /dev/(device name from above) -s 64 -F 32`
-      - 이것은 32KB 클러스터 크기를 가진 FAT32 파티션을 SD카드에 생성합니다
-    - 128GB 이상: `sudo mkfs.fat /dev/(device name from above) -s 128 -F 32`
-      - 이것은 64KB 클러스터 크기를 가진 FAT32 파티션을 SD카드에 생성합니다
-11. If the SD card had any files and folders on it before the format, copy everything back from your computer
+5. Take note of the name of the device that now appears. In the example above, it was `mmcblk0p1`, but it could also show up as `sda` or `sdb` if you are using a USB adapter
+   - If `RO` is set to 1, make sure the SD card lock switch is not engaged (in the 'down' position)
+6. Press CTRL + C to exit lsblk
+7. If necessary, install the `parted` and `dosfstools` packages using your package manager
+   - These packages are preinstalled on most distributions
+   - You can check if they are installed by running `sudo parted --help` and `sudo mkfs.vfat`, respectively
+8. Type `sudo parted /dev/<device name> mklabel msdos`, then press Enter
+9. Type `sudo parted -a opt /dev/<device name> mkpart primary fat32 0% 100%`, then press Enter
+10. Depending on the size of your SD card, type the following, then press Enter to reformat the new partition:
+    - 2GB or smaller: `sudo mkfs.vfat /dev/<device name> -s 64 -F 16`
+    - 4GB to 64GB: `sudo mkfs.vfat /dev/<device name> -s 64 -F 32`
+    - 128GB or larger: `sudo mkfs.vfat /dev/<device name> -s 128 -F 32`
+11. Type `sudo eject /dev/<device name>`, press Enter, then remove and reinsert the SD card
+12. If the SD card had any files and folders on it before the format, copy everything from your backup to the SD card
 
 ## 문제 해결
 

@@ -71,7 +71,7 @@ Dans cette section, vous préparerez l'exploit MSET9 en créant **temporairement
 6. Allumez votre console
 
 7. Ouvrez l'Éditeur Mii
-   - Ensure that you open Mii Maker, not Mii Plaza. Mii Maker can be identified using the ![Mii Maker](/images/screenshots/mset9/miimaker.png){height="24px" width="24px"} logo
+   - Assurez-vous d'ouvrir l'éditeur Mii et non la Place Mii StreetPass. L'éditeur Mii peut être reconnu avec le logo ![Éditeur Mii](/images/screenshots/mset9/miimaker.png){height="24px" width="24px"}
 
 8. Attendez que votre console atteigne l'écran [Bienvenue dans l'Éditeur Mii](/images/screenshots/mset9/mii-welcome.png), puis quittez l'Éditeur Mii et retournez au menu HOME
    - Vous verrez peut-être [cet écran](/images/screenshots/mset9/mii-extdata.png), qui indique que les données nécessaires ont été créées

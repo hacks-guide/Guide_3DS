@@ -12,7 +12,7 @@ Konsol harus sudah terpasang CFW modern (boot9strap + Luma3DS 8.0 ke atas) untuk
 
 ### Lampu LED daya/pemberitahuan
 
-:::details Konsol selalu mati daya saat dinyalakan, dan/atau muncul LED pemberitahuan saat menyala
+:::: details My console powers off when I try to turn it on, and/or the notification LED shows a color on boot
 
 Ada yang salah dengan berkas `boot.firm`. Jika masih di [boot9strap 1.4](https://github.com/SciresM/boot9strap/releases/tag/1.4), LED pemberitahuan 3DS mungkin berkelip warna tertentu. Warna ini untuk memberi tahu masalah terkait `boot.firm` di kartu SD atau memori internal. Pada versi lama dari boot9strap, lampu biru akan mati hampir seketika saat mencoba menyalakan konsol.
 
@@ -22,11 +22,17 @@ Jika LED pemberitahuan berkelip:
 - **Magenta**: 3DS tidak ketemu `boot.firm` di kartu SD. Masih ketemu `boot.firm` di memori internal, tapi berkasnya rusak.
 - **Merah**: 3DS ketemu `boot.firm` di kartu SD dan memori internal, tapi kedua berkasnya rusak.<br>**Jingga**: 3DS ketemu `boot.firm` rusak di kartu SD, tapi `boot.firm` masih aman di memori internal.<br>**Kuning**: 3DS tidak ketemu `boot.firm` di kartu SD, tapi `boot.firm` masih aman di memori internal.<br>**Hijau**: 3DS ketemu `boot.firm` di kartu SD dan memori internal, dan kedua berkasnya aman.
 
-Untuk mengganti baru berkas `boot.firm`; [unduh versi terkini dari Luma3DS](https://github.com/LumaTeam/Luma3DS/releases/latest), diekstrak, lalu taruh `boot.firm` di akar kartu SD. Jika berkas `boot.firm` selalu terdeteksi rusak, coba periksa galat di kartu SD ([Windows](h2testw-\(windows\)), [Linux](f3-\(linux\)), atau [macOS](f3xswift-\(mac\))). Perlu diingat, 3DS sering ada isu dengan berkas yang diekstrak WinRAR.
+Untuk mengganti baru berkas `boot.firm`; [unduh versi terkini dari Luma3DS](https://github.com/LumaTeam/Luma3DS/releases/latest), diekstrak, lalu taruh `boot.firm` di akar kartu SD. Jika berkas `boot.firm` selalu terdeteksi rusak, coba periksa galat di kartu SD ([Windows](h2testw-(windows)), [Linux](f3-(linux)), atau [macOS](f3xswift-(mac))). Perlu diingat, 3DS sering ada isu dengan berkas yang diekstrak WinRAR.
 
 Jika terdengar "bunyi letup", dan mungkin juga cahaya belakang layar menyala per sekian detik, berarti ada isu dengan fisik konsol (seperti kabel _backlight_ longgar). Coba nyalakan konsol tapi dipegang di kemiringan tertentu.
 
+::: warning
+
+If your console began to show a magenta or red notification LED on boot out of the blue (i.e., you did not make any changes to `boot.firm`), it may be a sign of hardware (RAM) failure. You can check for RAM failure by following the instructions [here](https://wiki.hacks.guide/wiki/3DS:Hardware_test).
+
 :::
+
+::::
 
 :::details Konsol tersangkut di layar hitam tapi lampu LED biru menyala terus
 
@@ -80,15 +86,17 @@ Penangan pengecualian ARM11 dinonaktifkan, atau belum ada _custom firmware_. Cob
 
 :::details Aplikasi terpasang menghilang di HOME Menu
 
-Ini bisa disebabkan dari banyak hal, tapi ini bisa jadi karena kartu SD tidak terbaca konsol.
-Kartu SD bisa diperiksa apakah terbaca dengan menahan SELECT di awal nyala dan lihat teks kuning di layar bawah; jika bertulis "Booted from CTRNAND via B9S", berarti konsol di-_boot_ dari memori internal dan bukan kartu SD.
-Jika seperti itu, coba langkah di bawah ini; diurut dari yang termudah ke tersusah:
+This can have multiple causes: most likely your SD card is not being read, you recently attempted to delete an application from System Settings, or the title database was corrupted.
+
+Kartu SD bisa diperiksa apakah terbaca dengan menahan SELECT di awal nyala dan lihat teks kuning di layar bawah; jika bertulis "Booted from CTRNAND via B9S", berarti konsol di-_boot_ dari memori internal dan bukan kartu SD. Jika seperti itu, coba langkah di bawah ini; diurut dari yang termudah ke tersusah:
 
 1. Matikan daya konsol, lepas kartu SD, sisip kembali, lalu nyalakan ulang konsol
 2. Matikan daya konsol, lepas kartu SD, sisipkan ke komputer Anda, unduh versi terkini dari [Luma3DS](https://github.com/LumaTeam/Luma3DS/releases/latest), lalu ekstrak `boot.firm` dari `Luma3DS.zip` dan taruh di akar kartu SD (timpa berkas yang ada)
-3. Matikan daya konsol, lepas kartu SD, sisipkan ke komputer Anda dan format ulang kartu SD sesuai OS komputer: [Windows](formatting-sd-\(windows\)), [macOS](formatting-sd-\(mac\)), [Linux](formatting-sd-\(linux\)) _(ini akan mengosongkan data kartu SD)_
-4. Uji kegalatan di kartu SD dengan mengikuti panduan sesuai OS komputer: [Windows](h2testw-\(windows\)), [Linux](f3-\(linux\)), [macOS](f3xswift-\(mac\)). Jika kartu SD disebut "faulty", berarti harus mengganti kartu SD
+3. Matikan daya konsol, lepas kartu SD, sisipkan ke komputer Anda dan format ulang kartu SD sesuai OS komputer: [Windows](formatting-sd-(windows)), [macOS](formatting-sd-(mac)), [Linux](formatting-sd-(linux)) _(ini akan mengosongkan data kartu SD)_
+4. Uji kegalatan di kartu SD dengan mengikuti panduan sesuai OS komputer: [Windows](h2testw-(windows)), [Linux](f3-(linux)), [macOS](f3xswift-(mac)). Jika kartu SD disebut "faulty", berarti harus mengganti kartu SD
 5. Slot kartu SD mungkin rusak. Join [Nintendo Homebrew on Discord](https://discord.gg/MWxPgEp) for further assistance
+
+If you instead see "Booted from SD via B9S", your console is reading the SD card and your HOME Menu issues are likely caused by something else. For more information, follow this [wiki page](https://wiki.hacks.guide/wiki/3DS:Missing_Titles).
 
 :::
 

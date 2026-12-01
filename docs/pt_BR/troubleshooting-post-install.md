@@ -12,7 +12,7 @@ As etapas detalhadas aqui geralmente assumem que o seu console tem um setup de c
 
 ### Luzes indicadoras de energia/notificação
 
-:::details Meu console desliga quando eu tento ligá-lo, e/ou o LED de notificação mostra uma cor ao iniciar
+:::: details My console powers off when I try to turn it on, and/or the notification LED shows a color on boot
 
 Há um problema com seu arquivo `boot.firm`. Se você estiver executando [boot9strap 1.4](https://github.com/SciresM/boot9strap/releases/tag/1.4), seu LED de notificação do 3DS poderá ter uma certa cor. Esta cor é usada para diagnosticar problemas que envolvem o arquivo `boot.firm` no cartão SD ou na memória interna. Em versões mais antigas do boot9strap, a luz azul irá desligar quase imediatamente ao tentar ligar o console.
 
@@ -26,7 +26,13 @@ Você pode obter um novo arquivo `boot.firm` baixando a [versão mais recente do
 
 Se você ouvir um "pop", potencialmente acompanhado com a tela ativando por um segundo, há um problema de hardware no seu dispositivo (como um cabo de tela desconectado). Você talvez possa fazer seu dispositivo inicializar segurando-o em certos ângulos.
 
+::: warning
+
+If your console began to show a magenta or red notification LED on boot out of the blue (i.e., you did not make any changes to `boot.firm`), it may be a sign of hardware (RAM) failure. You can check for RAM failure by following the instructions [here](https://wiki.hacks.guide/wiki/3DS:Hardware_test).
+
 :::
+
+::::
 
 :::details Meu console fica preso em uma tela preta com a luz azul ligada
 
@@ -80,15 +86,17 @@ Os ARM11 exception handlers estão desabilitados, ou custom firmware não está 
 
 :::details Estão faltando aplicativos instalados no Menu HOME
 
-Isso pode ser causado por várias razões, mas principalmente porque o seu cartão SD não está sendo lido pelo sistema.
-Você pode verificar se seu SD está sendo lido segurando SELECT durante a inicialização e verificando o texto amarelo na parte inferior; Se disser "Booted from CTRNAND via B9S", então seu console está iniciando da memória interna e não do cartão SD.
-Se este for o caso, tente os passos abaixo, os quais são listados de mais fácil para mais difícil:
+This can have multiple causes: most likely your SD card is not being read, you recently attempted to delete an application from System Settings, or the title database was corrupted.
+
+Você pode verificar se seu SD está sendo lido segurando SELECT durante a inicialização e verificando o texto amarelo na parte inferior; Se disser "Booted from CTRNAND via B9S", então seu console está iniciando da memória interna e não do cartão SD. Se este for o caso, tente os passos abaixo, os quais são listados de mais fácil para mais difícil:
 
 1. Desligue o console, remova o cartão SD, insira-o novamente e, em seguida, ligue seu console
 2. Desligue o console, remova o cartão SD, insira-o no seu computador, baixe a versão mais recente do [Luma3DS](https://github.com/LumaTeam/Luma3DS/releases/latest), extraia `boot.firm` do `Luma3DS.zip` e coloque-o na raiz do seu cartão SD (substituindo qualquer arquivo existente)
 3. Desligue o console, remova o cartão SD, insira-o no seu computador e reformate o cartão SD de acordo com o sistema operacional do seu computador: [Windows](formatting-sd-(windows)), [macOS](formatting-sd-(mac)), [Linux](formatting-sd-(linux)) _(isso irá apagar os dados do seu cartão SD)_
 4. Verifique se há erros no seu cartão SD de acordo com o sistema operacional do seu computador: [Windows](h2testw-(windows)), [Linux](f3-(linux)), [macOS](f3xswift-(mac)). Se o seu cartão SD estiver marcado como defeituoso, então você terá que substituir o cartão SD
 5. Sua entrada de cartão SD pode estar com problemas. Junte-se a [Nintendo Homebrew no Discord](https://discord.gg/MWxPgEp) para obter mais ajuda
+
+If you instead see "Booted from SD via B9S", your console is reading the SD card and your HOME Menu issues are likely caused by something else. For more information, follow this [wiki page](https://wiki.hacks.guide/wiki/3DS:Missing_Titles).
 
 :::
 

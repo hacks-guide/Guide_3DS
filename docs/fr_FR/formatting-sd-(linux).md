@@ -12,37 +12,44 @@ Cette page est seulement pour les utilisateurs de Linux. Si vous n'êtes pas sou
 
 :::
 
+::: warning
+
+Formatting an SD card will remove all of its contents. If you have files that you wish to keep, back them up to your computer before following these instructions.
+
+:::
+
 ::: info
 
-Plusieurs distributions Linux peuvent fournir des méthodes plus conviviales pour le formatage des cartes SD que celles que fournit ce guide, dont certaines peuvent être [trouvées ici] (https://wiki.hacks.guide/wiki/Formatting_an_SD_card/Linux). En particulier, si vous êtes sous SteamOS (par ex. Steam Deck, Steam Machine), consultez la page [Formater la SD (Gestionnaire de partitions de KDE)](formatting-sd-(kde)).
+Several Linux distributions provide more user-friendly methods for formatting SD cards than this guide provides, some of which can be [found here](https://wiki.hacks.guide/wiki/Formatting_an_SD_card/Linux). En particulier, si vous êtes sous SteamOS (par ex. Steam Deck, Steam Machine), consultez la page [Formater la SD (Gestionnaire de partitions de KDE)](formatting-sd-(kde)).
 
 :::
 
 ## Instructions
 
-1. Insérez votre carte SD dans votre ordinateur
-2. Si la carte SD contient des fichiers et des dossiers, copiez-les tous vers un dossier sur votre ordinateur
-3. Éjectez la carte SD de votre ordinateur
-4. Lancez le terminal Linux
-5. Tapez `watch "lsblk"`
-6. Insérez votre carte SD dans votre ordinateur
-7. Lisez le résultat. Il devrait ressembler à quelque chose comme ça :
+1. Make sure your SD card is **not** inserted
+2. Open a Terminal window, type `watch lsblk`, then press Enter
+3. Insert the SD card and watch for a new device appearing in lsblk
+4. Observe the output for the new device. Il devrait ressembler à quelque chose comme ça :
+
    ```
    NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
-   mmcblk0     179:0    0   3,8G  0 disk
-   └─mmcblk0p1 179:1    0   3,7G  0 part /run/media/user/FFFF-FFFF
+   mmcblk0     179:0    0   29.7G  0 disk
+   └─mmcblk0p1 179:1    0   29.5G  0 part /run/media/user/FFFF-FFFF
    ```
-8. Notez le nom de l'appareil. Dans l'exemple ci-dessus, c'était `mmcblk0p1`
-   - Si `RO` est défini à 1, assurez-vous que le cran de verouillage n'est pas glissé vers le bas
-9. Appuyez sur CTRL + C pour quitter le menu
-10. Tapez la suite en fonction de votre carte SD :
-    - 2Go ou moins : `sudo mkfs.fat /dev/(nom de l'appareil ci-dessus) -s 64 -F 16`
-      - Cela crée une seule partition FAT16 avec une taille de cluster de 32 Ko sur la carte SD
-    - 4 Go - 128 Go : `sudo mkfs.fat /dev/(nom de l'appareil ci-dessus) -s 64 -F 32`
-      - Cela crée une seule partition FAT32 avec une taille de cluster de 32 Ko sur la carte SD
-    - 128 Go ou plus: `sudo mkfs.fat /dev/(nom de l'appareil ci-dessus) -s 128 -F 32`
-      - Cela crée une seule partition FAT32 avec une taille de cluster de 64 Ko sur la carte SD
-11. Si la carte SD contenait des fichiers et dossiers avant le formatage, recopiez-les sur la carte SD depuis votre ordinateur
+5. Take note of the name of the device that now appears. In the example above, it was `mmcblk0p1`, but it could also show up as `sda` or `sdb` if you are using a USB adapter
+   - If `RO` is set to 1, make sure the SD card lock switch is not engaged (in the 'down' position)
+6. Press CTRL + C to exit lsblk
+7. If necessary, install the `parted` and `dosfstools` packages using your package manager
+   - These packages are preinstalled on most distributions
+   - You can check if they are installed by running `sudo parted --help` and `sudo mkfs.vfat`, respectively
+8. Type `sudo parted /dev/<device name> mklabel msdos`, then press Enter
+9. Type `sudo parted -a opt /dev/<device name> mkpart primary fat32 0% 100%`, then press Enter
+10. Depending on the size of your SD card, type the following, then press Enter to reformat the new partition:
+    - 2GB or smaller: `sudo mkfs.vfat /dev/<device name> -s 64 -F 16`
+    - 4GB to 64GB: `sudo mkfs.vfat /dev/<device name> -s 64 -F 32`
+    - 128GB or larger: `sudo mkfs.vfat /dev/<device name> -s 128 -F 32`
+11. Type `sudo eject /dev/<device name>`, press Enter, then remove and reinsert the SD card
+12. If the SD card had any files and folders on it before the format, copy everything from your backup to the SD card
 
 ## Dépannage
 
