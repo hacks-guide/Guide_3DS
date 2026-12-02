@@ -48,7 +48,7 @@ The location of the SD card slot and the type of SD card that is accepted depend
 
 Your (micro)SD card should conform to the following requirements:
 
-* **Brand**: Any name brand (Samsung, Kingston, Lexar, PNY, etc.)
+* **Brand**: Any name brand (Samsung, Kingston, Lexar, etc.)
     * Beware of fake or illegitimate SD cards (e.g. Memory SD, PRO PLUS, SanDian, Extreme Pro), particularly those purchased from online marketplaces like AliExpress. See [here](https://www.flashcarts.net/microsd-fakes) for a guide on spotting fake SD cards. Using a fake or illegitimate SD card is very likely to result in things not working, or even **data loss**!
     * **SanDisk** SD cards are currently not recommended for new purchases due to ongoing quality concerns, but are still preferable to fake SD cards.
 * **Capacity**: Between 2GB and 128GB (inclusive)
