@@ -48,16 +48,17 @@ L'emplacement du port carte SD et le type de carte SD accepté dépendent du mod
 
 Votre carte (micro)SD devrait se conformer aux exigences suivantes :
 
-- **Marque** : N'importe quelle grande marque (SanDisk, Samsung, Kingston, Lexar, PNY, etc.)
+- **Brand**: Any name brand (Samsung, Kingston, Lexar, etc.)
   - Méfiez-vous des cartes SD contrefaites ou d'imitation (par ex. Memory SD, PRO PLUS, SanDian, Extreme Pro), particulièrement celles achetées depuis des places de marché en ligne comme AliExpress. Voir [ici](https://www.flashcarts.net/microsd-fakes) pour un guide sur comment repérer les fausses cartes SD. Utiliser une carte SD contrefaite ou d'imitation en résultera probablement des dysfonctionnements, ou même d'une **perte de données** !
+  - **SanDisk** SD cards are currently not recommended for new purchases due to ongoing quality concerns, but are still preferable to fake SD cards.
 - **Capacité** : Entre 2 Go et 128 Go (inclus)
   - Ces cartes seront étiquetées SD (<= 2 Go), SDHC (4 Go - 32 Go), ou SDXC (64 Go et +)
   - Les cartes plus petites que 2 Go sont insuffisantes, ce qui est dû à la taille minimum d'une sauvegarde de la NAND (autour de 1 Go), qui est réalisée à la fin de ce guide par mesure de sécurité
   - Les cartes de 200 Go ou plus fonctionneront quand même, mais ne sont pas recommandées en raison de possibles problèmes avec les graphismes DS/GBA et les thèmes personnalisés
 - **Vitesse** : N'importe
-  - Actuellement, les cartes les moins chères en vente sont les **Class 10** (par ex. SanDisk Ultra). Des cartes plus rapides sont acceptables, mais la 3DS ne pourra pas tirer parti de leur vitesse
+  - Currently, the cheapest cards on the market are **Class 10** (e.g. Samsung Evo). Des cartes plus rapides sont acceptables, mais la 3DS ne pourra pas tirer parti de leur vitesse
 - **Format** : FAT32 avec MBR
-  - Les cartes de 32 Go ou moins devraient être déjà formatées de cette manière, tandis que les cartes SD plus grandes devront être manuellement formatées : [Windows](formatting-sd-(windows)), [macOS](formatting-sd-(mac)), [Linux](formatting-sd-(linux)) (incluant SteamOS)
+  - Cards that are 32GB or smaller should already be formatted in this way, while larger SD cards will have to be manually formatted: [Windows](formatting-sd-(windows)), [macOS](formatting-sd-(mac)), [Linux](formatting-sd-(linux)), [Linux (KDE)](formatting-sd-(kde))
 
 Pour les consoles qui utilisent une carte SD grand-format, une carte microSD dans un adaptateur pour carte SD fonctionnera de la même manière.
 

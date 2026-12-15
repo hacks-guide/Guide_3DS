@@ -45,9 +45,9 @@
 8. Πληκτρολογήστε `sudo parted /dev/<όνομα συσκευής> mklabel msdos` και πατήστε Enter
 9. Πληκτρολογήστε `sudo parted -a opt /dev/<όνομα συσκευής> mkpart primary fat32 0% 100%` και πατήστε Enter
 10. Ανάλογα με το μέγεθος της κάρτας SD, πληκτρολογήστε τα παρακάτω και, στη συνέχεια, πατήστε Enter για να διαμορφώσετε εκ νέου το νέο διαμέρισμα:
-    - 2GB ή μικρότερη: `sudo mkfs.vfat /dev/<όνομα συσκευής> -s 64 -F 16`
-    - 4GB έως 64GB: `sudo mkfs.vfat /dev/<όνομα συσκευής> -s 64 -F 32`
-    - 128GB ή μεγαλύτερη: `sudo mkfs.vfat /dev/<όνομα συσκευής> -s 128 -F 32`
+    - 2GB or smaller: `sudo mkfs.vfat /dev/<partition name> -s 64 -F 16`
+    - 4GB to 64GB: `sudo mkfs.vfat /dev/<partition name> -s 64 -F 32`
+    - 128GB or larger: `sudo mkfs.vfat /dev/<partition name> -s 128 -F 32`
 11. Πληκτρολογήστε `sudo eject /dev/<όνομα συσκευής>`, πατήστε Enter και, στη συνέχεια, αφαιρέστε και επανατοποθετήστε την κάρτα SD
 12. Εάν υπήρχαν τυχόν αρχεία και φάκελοι στην κάρτα SD πριν από τη διαμόρφωση, αντιγράψτε τα πάντα από το αντίγραφο ασφαλείας σας στην κάρτα SD
 

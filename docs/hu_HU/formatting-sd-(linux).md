@@ -45,9 +45,9 @@ Számos Linux disztribúció felhasználóbarátabb módszereket kínál az SD-k
 8. Írd be a `sudo parted /dev/<device name> mklabel msdos` parancsot, majd nyomj Entert
 9. Írd be a `sudo parted -a opt /dev/<device name> mkpart primary fat32 0% 100%` parancsot, majd nyomj Entert
 10. Az SD-kártyád méretétől függően írd be az alábbi parancsot, majd nyomd meg az Enter billentyűt az új partíció újraformázásához:
-    - 2GB vagy kisebb: `sudo mkfs.vfat /dev/<device name> -s 64 -F 16`
-    - 4 GB - 64 GB: `sudo mkfs.vfat /dev/<device name> -s 64 -F 32`
-    - 128 GB vagy nagyobb: `sudo mkfs.vfat /dev/<device name> -s 128 -F 32`
+    - 2 GB vagy kisebb: `sudo mkfs.vfat /dev/<partition name> -s 64 -F 16`
+    - 4 GB - 64 GB: `sudo mkfs.vfat /dev/<partition name> -s 64 -F 32`
+    - 128 GB vagy nagyobb: `sudo mkfs.vfat /dev/<partition name> -s 128 -F 32`
 11. Írd be a `sudo eject /dev/<device name>` parancsot, nyomd meg az Enter billentyűt, majd vedd ki és rakd vissza az SD-kártyát
 12. Ha az SD kártya tartalmazott adatot a formázás előtt, akkor azokat most másold vissza az SD kártyára
 
