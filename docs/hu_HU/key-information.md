@@ -48,16 +48,17 @@ Az SD kártya slot helye és az SD kártya típusa amit elfogad a 3DS modelledt�
 
 Az SD/microSD kártyádnak a következő követelményeknek kell megfelelnie:
 
-- **Márka**: Bármilyen ismert márka (SanDisk, Samsung, Kingston, Lexar, PNY, stb.)
+- **Márka**: Bármilyen ismert márka (Samsung, Kingston, Lexar, stb.)
   - Óvakodj a fake vagy illegitim SD kártyáktól (pl. Memory SD, PRO PLUS, SanDian, Extreme Pro), főleg azoktól, amit online piactereken vásárolsz, mint például az AliExpress. [Itt](https://www.flashcarts.net/microsd-fakes) találhatsz egy útmutatót a kamu kártyák kiszúrásához. A fake vagy illegitim SD kártyák használata könnyen vezethet a dolgok nem működéséhez és még **adatvesztéshez** is!
+  - A **SanDisk** SD-kártyák vásárlását jelenleg nem ajánljuk a folyamatos minőségi problémák miatt, de még mindig jobb választás, mint a hamis SD-kártyák.
 - **Kapacitás**: 2 GB és 128 GB között (határokat beleérve)
   - Ezek a kártyák a következőképpen feliratozottak: SD (<=2 GB), SDHC (4 GB-32 GB), vagy SDXC (64 GB+)
   - A 2 GB-nál kisebb kártyák nem megfelelőek, a NAND mentés minimum mérete miatt (kb. 1 GB), ami ennek az útmutatónak végén készül, mint biztonsági lépés
   - 200 GB vagy nagyobb kártyák működni fognak, de nem ajánlottak a lehetséges hibák amit okozhatnak a DS/GBA grafikában és az egyedi témákban
 - **Sebesség**: Bármilyen
-  - Jelenleg a legolcsóbb kártya a piacon **Class 10** (pl. SanDisk Ultra). Gyorsabb kártyák elfogadhatók, de a 3DS nem tudja kihasználni a nagyobb sebességük
+  - Jelenleg a legolcsóbb kártyák a piacon **Class 10** kártyák (pl.Samsung Evo). Gyorsabb kártyák elfogadhatók, de a 3DS nem tudja kihasználni a nagyobb sebességük
 - **Formátum**: FAT32 MBR-rel
-  - A 32 GB vagy kisebb kártyák eleve erre vannak formázvam míg a nagyobb SD kártyákat valószínűleg maniálisan kell formázni: [Windows](formatting-sd-(windows)), [macOS](formatting-sd-(mac)), [Linux](formatting-sd-(linux)) (beleértve a SteamOS-t)
+  - A 32 GB vagy kisebb kártyák eleve erre vannak formázva, míg a nagyobb SD kártyákat valószínűleg maniálisan kell formázni: [Windows](formatting-sd-(windows)), [macOS](formatting-sd-(mac)), [Linux](formatting-sd-(linux)), [Linux (KDE)](formatting-sd-(kde))
 
 A teljes méretű SD kártyát használó konzolok esetében egy microSD kárty egy adapterben azzal egyenértékűen működik.
 

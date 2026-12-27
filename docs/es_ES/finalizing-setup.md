@@ -82,7 +82,7 @@ En esta sección, actualizarás tu sistema a la última versión, lo cual es seg
 
 ### Sección III - configuración RTC y DSP
 
-En esta sección, sincronizarás el reloj interno de la 3DS con la hora real y volcarás el firmware de sonido (que es necesario para que algunos software homebrew utilicen el sonido correctamente).
+In this section, you will sync your 3DS internal clock with the actual time and dump the sound firmware (which is necessary for some homebrew software to use sound properly).
 
 1. Press (Left Shoulder) + (D-Pad Down) + (Select) at the same time to open the Rosalina menu
    - Si alguno de estos botones no funciona, descarga [config.ini](/assets/config.ini) y ponlo en tu carpeta `luma `, reemplazando el archivo existente. Esto cambiará la combinación de botones del menú de Rosalina a (X) + (Y)

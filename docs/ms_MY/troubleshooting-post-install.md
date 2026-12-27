@@ -12,7 +12,7 @@ The steps detailed here generally assume that your console has a modern custom f
 
 ### Power/notification light indicators
 
-:::details My console powers off when I try to turn it on, and/or the notification LED shows a color on boot
+:::: details My console powers off when I try to turn it on, and/or the notification LED shows a color on boot
 
 There is an issue with your `boot.firm` file. If you're running [boot9strap 1.4](https://github.com/SciresM/boot9strap/releases/tag/1.4), your 3DS notification LED may flash a certain color. This color is used to diagnose issues involving your `boot.firm` file on SD card or internal memory. On older versions of boot9strap, the blue light will power off almost immediately when trying to turn on the console.
 
@@ -22,11 +22,17 @@ If the notification LED flashes:
 - **Magenta**: Your 3DS was not able to find `boot.firm` on your SD card. It was able to find `boot.firm` on internal memory, but the file is corrupted.
 - **Red**: Your 3DS was able to find `boot.firm` on both your SD card and on internal memory, but both files are corrupted.
 
-You can get a new `boot.firm` file by downloading the [latest release of Luma3DS](https://github.com/LumaTeam/Luma3DS/releases/latest), extracting it, and placing `boot.firm` on the root of your SD card. If your `boot.firm` file is consistently being detected as corrupted, you may want to check your SD card for errors ([Windows](h2testw-\(windows\)), [Linux](f3-\(linux\)), or [macOS](f3xswift-\(mac\))). Also, note that the 3DS tends to have issues with files extracted using WinRAR.
+You can get a new `boot.firm` file by downloading the [latest release of Luma3DS](https://github.com/LumaTeam/Luma3DS/releases/latest), extracting it, and placing `boot.firm` on the root of your SD card. If your `boot.firm` file is consistently being detected as corrupted, you may want to check your SD card for errors ([Windows](h2testw-(windows)), [Linux](f3-(linux)), or [macOS](f3xswift-(mac))). Also, note that the 3DS tends to have issues with files extracted using WinRAR.
 
 If you hear a "popping sound", potentially accompanied with the backlight turning on for a split second, there is a hardware issue with your console (such as a disconnected backlight cable). You may be able to get your console to boot by holding it at certain angles.
 
+::: warning
+
+If your console began to show a magenta or red notification LED on boot out of the blue (i.e., you did not make any changes to `boot.firm`), it may be a sign of hardware (RAM) failure. You can check for RAM failure by following the instructions [here](https://wiki.hacks.guide/wiki/3DS:Hardware_test).
+
 :::
+
+::::
 
 :::details My console gets stuck on a black screen with blue power light staying on
 
@@ -35,19 +41,19 @@ The steps below can be attempted in any order, but are listed from least to most
 1. Power off your console, remove the SD card, re-insert it, then power on your console.
 2. Power off your console, eject the game cartridge if inserted, power on your console, then wait up to ten minutes. If your console boots within ten minutes, the issue has been fixed and is unlikely to reoccur
 3. Rename the `Nintendo 3DS` folder on your SD card to `Nintendo 3DS_BACKUP`, then attempt to boot. If your console successfully boots, there is some issue within your `Nintendo 3DS` folder. Try clearing HOME Menu extdata:
-    - Navigate to `/Nintendo 3DS/<ID0>/<ID1>/extdata/00000000/`
-    - Delete the corresponding folder for your 3DS region:
-        - **EUR Region**: `00000098`
-        - **JPN Region**: `00000082`
-        - **USA Region**: `0000008f`
-        - **CHN Region**: `000000A1`
-        - **KOR Region**: `000000A9`
-        - **TWN Region**: `000000B1`
+   - Navigate to `/Nintendo 3DS/<ID0>/<ID1>/extdata/00000000/`
+   - Delete the corresponding folder for your 3DS region:
+     - **EUR Region**: `00000098`
+     - **JPN Region**: `00000082`
+     - **USA Region**: `0000008f`
+     - **CHN Region**: `000000A1`
+     - **KOR Region**: `000000A9`
+     - **TWN Region**: `000000B1`
 4. Try booting into recovery mode and updating your system:
-    - Power off your console
-    - Hold (Left Shoulder) + (Right Shoulder) + (D-Pad Up) + (A)
-    - Power on your console
-    - If you were successful, the console will boot to an "update your system" screen
+   - Power off your console
+   - Hold (Left Shoulder) + (Right Shoulder) + (D-Pad Up) + (A)
+   - Power on your console
+   - If you were successful, the console will boot to an "update your system" screen
 5. Follow the [CTRTransfer](ctrtransfer) guide
 6. For further support, ask for help at [Nintendo Homebrew on Discord](https://discord.gg/MWxPgEp)
 
@@ -80,15 +86,17 @@ ARM11 exception handlers are disabled, or custom firmware is not installed. Try 
 
 :::details HOME Menu is missing installed applications
 
-This could be caused by various reasons, but most likely because your SD card is not being read by the system.
-You can check if your SD is being read by holding SELECT on boot and checking the yellow text on the bottom screen; if it says "Booted from CTRNAND via B9S", then your console is booting from the internal memory and not from the SD card.
-If this is the case, attempt the steps below, which are listed from easiest to hardest:
+This can have multiple causes: most likely your SD card is not being read, you recently attempted to delete an application from System Settings, or the title database was corrupted.
+
+You can check if your SD is being read by holding SELECT on boot and checking the yellow text on the bottom screen; if it says "Booted from CTRNAND via B9S", then your console is booting from the internal memory and not from the SD card. If this is the case, attempt the steps below, which are listed from easiest to hardest:
 
 1. Power off your console, remove the SD card, re-insert it, then power on your console
 2. Power off your console, remove the SD card, insert it on your computer, download the latest release of [Luma3DS](https://github.com/LumaTeam/Luma3DS/releases/latest), extract `boot.firm` from the `Luma3DS.zip` and place it on the root of your SD card (replacing any existing file)
-3. Power off your console, remove the SD card, insert it on your computer and reformat your SD card according to your computer's operating system: [Windows](formatting-sd-\(windows\)), [macOS](formatting-sd-\(mac\)), [Linux](formatting-sd-\(linux\)) _(this will wipe your SD card data)_
-4. Test your SD card for errors by following the guide according to your computer's operating system: [Windows](h2testw-\(windows\)), [Linux](f3-\(linux\)), [macOS](f3xswift-\(mac\)). If your SD card is marked as faulty, then you will have to replace your SD card
+3. Power off your console, remove the SD card, insert it on your computer and reformat your SD card according to your computer's operating system: [Windows](formatting-sd-(windows)), [macOS](formatting-sd-(mac)), [Linux](formatting-sd-(linux)) _(this will wipe your SD card data)_
+4. Test your SD card for errors by following the guide according to your computer's operating system: [Windows](h2testw-(windows)), [Linux](f3-(linux)), [macOS](f3xswift-(mac)). If your SD card is marked as faulty, then you will have to replace your SD card
 5. Your SD card slot may be broken. Join [Nintendo Homebrew on Discord](https://discord.gg/MWxPgEp) for further assistance
+
+If you instead see "Booted from SD via B9S", your console is reading the SD card and your HOME Menu issues are likely caused by something else. For more information, follow this [wiki page](https://wiki.hacks.guide/wiki/3DS:Missing_Titles).
 
 :::
 
@@ -164,12 +172,12 @@ Join [Nintendo Homebrew on Discord](https://discord.gg/MWxPgEp) for assistance, 
 2. Pasang kad SD anda ke dalam komputer
 3. Navigate to the `/Nintendo 3DS/<ID0>/<ID1>/extdata/00000000/` folder on your SD card
 4. Delete the corresponding folder for your 3DS region:
-    - **EUR Region**: `00000098`
-    - **JPN Region**: `00000082`
-    - **USA Region**: `0000008f`
-    - **CHN Region**: `000000A1`
-    - **KOR Region**: `000000A9`
-    - **TWN Region**: `000000B1`
+   - **EUR Region**: `00000098`
+   - **JPN Region**: `00000082`
+   - **USA Region**: `0000008f`
+   - **CHN Region**: `000000A1`
+   - **KOR Region**: `000000A9`
+   - **TWN Region**: `000000B1`
 5. Reinsert your SD card into your console
 
 :::
@@ -180,10 +188,10 @@ Join [Nintendo Homebrew on Discord](https://discord.gg/MWxPgEp) for assistance, 
 2. Pasang kad SD anda ke dalam komputer
 3. Navigate to the `/Nintendo 3DS/<ID0>/<ID1>/extdata/00000000/` folder on your SD card
 4. Delete the corresponding folder for your 3DS region:
-    - **EUR Region**: `000002ce`
-    - **JPN Region**: `000002cc`
-    - **USA Region**: `000002cd`
-    - **KOR Region**: `000002cf`
+   - **EUR Region**: `000002ce`
+   - **JPN Region**: `000002cc`
+   - **USA Region**: `000002cd`
+   - **KOR Region**: `000002cf`
 5. Reinsert your SD card into your console
 
 :::
@@ -203,9 +211,9 @@ However, if you do not know the PIN and therefore cannot access the console's se
 
 1. Go to [this website](https://mkey.eiphax.tech/)
 2. Fill the following boxes with the information:
-    - Device Type: Select "3DS" (the same applies if you are using a 2DS, New 3DS (XL/LL) or New 2DS (XL/LL))
-    - System Date: The day and month your console's clock is set to
-    - Inquiry Number: Can be obtained by pressing "Forgot PIN" then "I Forgot" in the Parental Controls screen
+   - Device Type: Select "3DS" (the same applies if you are using a 2DS, New 3DS (XL/LL) or New 2DS (XL/LL))
+   - System Date: The day and month your console's clock is set to
+   - Inquiry Number: Can be obtained by pressing "Forgot PIN" then "I Forgot" in the Parental Controls screen
 3. After you have obtained your mkey, press OK on the screen you have obtained your Inquiry Number, then input the master key
 4. Press "Clear Settings", then "Delete" to remove all Parental Controls data
 

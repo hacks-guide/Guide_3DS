@@ -38,7 +38,7 @@ All applications installed on this guide are open-source. If you are interested 
 
 ::: info
 
-如果你的主机先前破解过，且先前的破解是基于 EmuNAND 的，并且现在你希望将你的 EmuNAND/RedNAND 移植至 SysNAND，请在继续前进行[移植 EmuNAND](move-emunand)。 如果你不知道 EmuNAND 是啥的话，大概你也不需要做这个了。
+如果你的主机先前破解过，且先前的破解是基于 EmuNAND 的，并且现在你希望将你的 EmuNAND/RedNAND 移植至 SysNAND，请在继续前进行[移植 EmuNAND](move-emunand)。如果你不知道 EmuNAND 是啥的话，大概你也不需要做这个了。
 
 :::
 
@@ -82,7 +82,7 @@ The screenshot below indicates the minimum SD card layout that is required to fo
 
 ### Section III - RTC and DSP setup
 
-本节中，你将会把主机的内部时钟同步现实时间，并导出声卡的固件（部分自制程序需要使用它来正确发声）。
+In this section, you will sync your 3DS internal clock with the actual time and dump the sound firmware (which is necessary for some homebrew software to use sound properly).
 
 1. 同时按下 “L” + “↓” + “Select” 键来打开 Rosalina 菜单
    - If one of these buttons is broken, download [config.ini](/assets/config.ini) and put it in your `luma` folder, replacing the existing one. This will change the Rosalina menu key combination to (X) + (Y)

@@ -31,7 +31,7 @@ Se hai un DSpico, dovrai flasharlo con un firmware compatibile con ntrboot. Per 
   - L'unità dovrebbe disconnettersi in automatico dopo alcuni secondi
 - **Dopo la disconnessione automatica**, disconnetti il DSpico dal computer e reinserisci la scheda microSD
   - Il firmware ibrido è stato flashato con successo
-    :::
+:::
 
 ::: tip
 

@@ -38,7 +38,7 @@ All applications installed on this guide are open-source. If you are interested 
 
 ::: info
 
-如果您先前的自製韌體為基於 EmuNAND 的系統，且您希望將您的 EmuNAND/RedNAND 移植至 SysNAND，請在繼續前進行 [移植 EmuNAND](move-emunand) 頁面中的指示。 如果您不知道 EmuNAND 是什麼的話，這部分大概不適用於您。
+如果您先前的自製韌體為基於 EmuNAND 的系統，且您希望將您的 EmuNAND/RedNAND 移植至 SysNAND，請在繼續前進行 [移植 EmuNAND](move-emunand) 頁面中的指示。如果您不知道 EmuNAND 是什麼的話，這部分大概不適用於您。
 
 :::
 
@@ -82,7 +82,7 @@ In this section, you will update your system to the latest version, which is saf
 
 ### Section III - RTC and DSP setup
 
-In this section, you will sync your 3DS internal clock with the actual time and dump the sound firmware (which is necesssary for some homebrew software to use sound properly).
+In this section, you will sync your 3DS internal clock with the actual time and dump the sound firmware (which is necessary for some homebrew software to use sound properly).
 
 1. 同時按下『L』+『下』+『Select』鍵以啟動 Rosalina 選單
    - If one of these buttons is broken, download [config.ini](/assets/config.ini) and put it in your `luma` folder, replacing the existing one. This will change the Rosalina menu key combination to (X) + (Y)

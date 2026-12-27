@@ -82,7 +82,7 @@ Di bagian ini akan memperbarui sistem ke versi terbaru, ini aman dilakukan denga
 
 ### Bagian III - Penyiapan RTC dan DSP
 
-Di bagian ini akan menyelaraskan jam internal 3DS dengan jam sebenarnya, dan men-_dump firmware_ suara (beberapa _homebrew_ perlu ini untuk menghasilkan suara dengan benar).
+In this section, you will sync your 3DS internal clock with the actual time and dump the sound firmware (which is necessary for some homebrew software to use sound properly).
 
 1. Tekan (L) + (Tombol Bawah) + (Select) bersamaan untuk membuka menu Rosalina
    - Jika tombol tersebut ada yang rusak, unduh [config.ini](/assets/config.ini) dan taruh di folder `luma`, timpa berkas yang ada. Ini akan mengubah kombo tombol menu Rosalina ke (X) + (Y)
