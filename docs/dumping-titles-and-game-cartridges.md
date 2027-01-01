@@ -36,8 +36,8 @@ These instructions are written for use with GodMode9 v2.0.0 or later. If you hav
 
 Insert the game cartridge you intend to dump into your console.
 
-* 3DS game cartridges will be dumped to a `.3ds` format
-* NDS game cartridges will be dumped to a `.nds` format
+* 3DS game cartridges will be dumped in a `.3ds` format.
+* NDS game cartridges will be dumped in a `.nds` format.
 
 :::
 
@@ -161,6 +161,6 @@ For organizational purposes, copy each `.cia` file you wish to encrypt / decrypt
 1. Select the option to perform the desired function:
     * **Encrypt to 0:/gm9/out:** Create an encrypted copy of the selected `.cia` file in the `/gm9/out/` folder on your SD card.
     * **Decrypt to 0:/gm9/out:** Create a decrypted copy of the selected `.cia` file in the `/gm9/out/` folder on your SD card.
-    * **Encrypt inplace:** Replace the selected `.cia` file with an encrypted version.
-    * **Decrypt inplace:** Replace the selected `.cia` file with a decrypted version.
+    * **Encrypt in-place:** Replace the selected `.cia` file with an encrypted version.
+    * **Decrypt in-place:** Replace the selected `.cia` file with a decrypted version.
 1. Your encrypted / decrypted `.cia` will be output to the desired location.

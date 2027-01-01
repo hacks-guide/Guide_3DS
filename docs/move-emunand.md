@@ -54,7 +54,7 @@ If you do not have any GBA VC games or saves that you care about, skip this sect
 
 ::: info
 
-Note that this is not necessary for any other kind of Virtual Console games (GBC, NES, etc)
+Note that this is not necessary for any other kind of Virtual Console games (GBC, NES, etc).
 
 :::
 

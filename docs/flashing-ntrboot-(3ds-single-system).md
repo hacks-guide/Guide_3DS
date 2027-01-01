@@ -2,7 +2,7 @@
 
 ## Required Reading
 
-Before proceeding, ensure you have read all of the information on [ntrboot](ntrboot)
+Before proceeding, ensure you have read all of the information on [ntrboot](ntrboot).
 
 This method requires nothing more than your stock unhacked 3DS and a compatible flashcart. This method uses the flashcart to run the ntrboot flasher `.nds` file on your 3DS. This means that your flashcart must support launching `.nds` files on your 3DS's version. See the flashcart table on [ntrboot](ntrboot) for more information.
 

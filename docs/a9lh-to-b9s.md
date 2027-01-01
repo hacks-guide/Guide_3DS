@@ -41,7 +41,7 @@ For all steps in this section, if any of the files already exist, overwrite them
 1. Copy everything from the latest Luma3DS `.zip` to the root of your SD card.
     * The root of the SD card refers to the initial directory on your SD card where you can see the Nintendo 3DS folder, but are not inside of it.
 1. Copy `arm9loaderhax.bin` from the v7.0.5 Luma3DS `.zip` to the root of your SD card.
-1. Copy `SafeB9SInstaller.bin` from the SafeB9SInstaller `.zip` to the `/luma/payloads/` folder on your SD card
+1. Copy `SafeB9SInstaller.bin` from the SafeB9SInstaller `.zip` to the `/luma/payloads/` folder on your SD card.
     * If the `luma` or `payloads` folder doesn't exist, create them.
     * Delete any other existing `.bin` payloads (`GodMode9.bin`, `Decrypt9WIP.bin`, `Hourglass9.bin`, etc.) in the `/luma/payloads/` folder on your SD card as they will not be compatible with boot9strap compatible Luma3DS versions.
 1. Create a folder named `boot9strap` on the root of your SD card.

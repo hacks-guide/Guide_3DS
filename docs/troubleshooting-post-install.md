@@ -28,7 +28,7 @@ If you hear a "popping sound", potentially accompanied with the backlight turnin
 
 ::: warning
 
-If your console began to show a magenta or red notification LED on boot out of the blue (i.e., you did not make any changes to `boot.firm`), it may be a sign of hardware (RAM) failure. You can check for RAM failure by following the instructions [here](https://wiki.hacks.guide/wiki/3DS:Hardware_test).
+If your console began to show a magenta or red notification LED on boot out of the blue (i.e., you did not make any changes to `boot.firm`), it may be a sign of hardware (RAM) failure. You can check for RAM failure by following the instructions on the [hacks.guide wiki](https://wiki.hacks.guide/wiki/3DS:Hardware_test).
 
 :::
 
