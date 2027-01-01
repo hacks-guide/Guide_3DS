@@ -6,7 +6,11 @@ Ceci est une section complémentaire sur comment formater une carte SD pour êtr
 
 Si la carte SD est déjà reconnue par la 3DS, ce guide n'est pas nécessaire.
 
-Cette page est seulement pour les utilisateurs de Mac. Si vous n'utilisez pas un Mac, jetez un œil aux pages [Formater la SD (Windows)](formatting-sd-(windows)) ou [Formater la SD (Linux)](formatting-sd-(linux)).
+::: warning
+
+Cette page est seulement pour les utilisateurs de Mac. Si vous n'utilisez pas un Mac, consultez les pages [Formater la SD (Windows)](formatting-sd-(windows)) ou [Formater la SD (Linux)](formatting-sd-(linux)).
+
+:::
 
 ## Instructions
 
@@ -14,13 +18,13 @@ Cette page est seulement pour les utilisateurs de Mac. Si vous n'utilisez pas un
 
 1. Insérez votre carte SD dans votre ordinateur
 
-2. Si la carte SD contient des fichiers et des dossiers, copiez-les tous vers un dossier sur votre ordinateur
+2. Si la carte SD contient des fichiers ou des dossiers, copiez tout le contenu dans un dossier de votre ordinateur
 
-3. Lancez l'appli 'Utilitaire de Disque'
+3. Lancez l'application 'Utilitaire de disque'
 
 4. Dans le menu en haut et à gauche "Présentation", choisissez "Afficher tous les appareils"
 
-5. Sélectionnez votre carte SD dans le panneau à gauche
+5. Sélectionnez votre carte SD dans le panneau de gauche
 
    ::: danger
 
@@ -34,7 +38,7 @@ Cette page est seulement pour les utilisateurs de Mac. Si vous n'utilisez pas un
 
 8. Assurez-vous que le "Format" est défini à "MS-DOS (FAT)"
 
-9. Assurez-vous que le "Schéma" est défini à "Enregistrement de démarrage principal"
+9. Assurez-vous que le "Schéma" est défini à "Enregistrement de démarrage principal (MBR)"
    - Si l'option "Schéma" n'est pas affichée, cliquez sur "Annuler" et assurez-vous de choisir l'appareil au lieu d'un volume
 
 10. Cliquez sur "Effacer"
@@ -43,7 +47,7 @@ Cette page est seulement pour les utilisateurs de Mac. Si vous n'utilisez pas un
 
 12. Cliquez sur "Fermer"
 
-13. Si la carte SD contenait des fichiers et dossiers avant le formatage, copiez-les sur la carte SD depuis votre ordinateur
+13. Si la carte SD contenait des fichiers et dossiers avant le formatage, recopiez-les sur la carte SD depuis votre ordinateur
 
 ### OS X Yosemite (10.10) et antérieur
 
@@ -51,9 +55,9 @@ Cette page est seulement pour les utilisateurs de Mac. Si vous n'utilisez pas un
 
 2. Si la carte SD contient des fichiers et des dossiers, copiez-les tous vers un dossier sur votre ordinateur
 
-3. Lancez l'appli 'Utilitaire de Disque'
+3. Lancez l'application 'Utilitaire de disque'
 
-4. Sélectionnez votre carte SD dans le panneau à gauche
+4. Sélectionnez votre carte SD dans le panneau de gauche
 
    ::: danger
 
@@ -72,7 +76,7 @@ Cette page est seulement pour les utilisateurs de Mac. Si vous n'utilisez pas un
 
 9. Cliquez sur "Options" en dessous du schéma de partition
 
-10. Choisissez "Enregistrement de Démarrage Principal"
+10. Choisissez "Enregistrement de démarrage principal (MBR)"
 
 11. Cliquez sur "OK"
 
@@ -82,9 +86,9 @@ Cette page est seulement pour les utilisateurs de Mac. Si vous n'utilisez pas un
 
 14. Attendez que le formatage se termine
 
-15. Fermez l'Utilitaire de Disque
+15. Fermez l'Utilitaire de disque
 
-16. Si la carte SD contenait des fichiers et dossiers avant le formatage, copiez-les sur la carte SD depuis votre ordinateur
+16. Si la carte SD contenait des fichiers et dossiers avant le formatage, recopiez-les sur la carte SD depuis votre ordinateur
 
 ## Dépannage
 

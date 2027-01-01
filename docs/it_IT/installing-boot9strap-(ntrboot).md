@@ -12,6 +12,12 @@ Per usare i link [magnet](https://wikipedia.org/wiki/Magnet_URI_scheme) di quest
 - L'ultima versione di [boot9strap](https://github.com/SciresM/boot9strap/releases/download/1.4/boot9strap-1.4.zip) (download diretto)
 - L'ultima versione di [Luma3DS](https://github.com/LumaTeam/Luma3DS/releases/latest) (il file `.zip` di Luma3DS)
 
+::: warning
+
+Se stai usando un **DSpico** o un **Ace3DS X**, assicurati di avere una scheda microSD vuota inserita nel suo slot microSD. Non è necessario inserire alcun file nella microSD; queste schede di gioco ne richiedono una inserita per avviare ntrboot.
+
+:::
+
 ## Istruzioni
 
 ### Sezione I - Preparazione
@@ -44,7 +50,7 @@ Per usare i link [magnet](https://wikipedia.org/wiki/Magnet_URI_scheme) di quest
    - Questo passaggio non è necessario su un Old 2DS (che ha un interruttore per la modalità riposo)
 2. Spegni la tua console
 3. Inserisci la flashcart nella tua console
-4. Posiziona il magnete sulla console per attivare il sensore della modalità riposo
+4. Posiziona i magneti vicino i pulsanti (A)(B)(X)(Y) per attivare il sensore di standby
    - Su Old 2DS, devi invece attivare la levetta della modalità riposo
 5. Tieni premuto i pulsanti (Start) + (Select) + (X) + (Accensione) per alcuni secondi, quindi rilascia i pulsanti
    - Data la complessita dell'operazione, potrebbero volerci più tentativi
@@ -85,11 +91,19 @@ ___
 
 Questa è una sezione facoltativa che ti permetterà di riportare la flashcart al suo stato originale (per poter utilizzarne le funzionalità standard).
 
+::: warning
+
+Non seguire questa sezione se hai un **DSpico**, in quanto il firmware ibrido funziona sia per ntrboot sia come normale flashcart.
+
+Chi ha un **Ace3DS X** può invertire la levetta sulla scheda di gioco per farla tornare una flashcart normale.
+
+:::
+
 Tieni presente che la Acekard 2i mantiene le funzionalità di avvio dei file `.nds` mentre l'exploit ntrboot è installato. Questo vale soltanto quando l'Acekard 2i è utilizzata su NDS o su 3DS con custom firmware installato! Su DSi o su 3DS non modificati, l'Acekard 2i non potrà avviare file `.nds` finché l'exploit ntrboot è installato.
 
 Non seguire questa parte finché non avrai completato tutte le altre istruzioni indicate in questa pagina.
 
-### Sezione V - Rimozione di ntrboot
+### Sezione V (opzionale) - Rimozione di ntrboot
 
 #### Cosa serve
 

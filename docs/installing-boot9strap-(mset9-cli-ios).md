@@ -40,11 +40,11 @@ In this section, you will prepare the MSET9 exploit by **temporarily** creating 
 
 <!--@include: ./_include/ish-chorus.md -->
 
-::: info
+    ::: info
 
-![](/images/screenshots/mset9/mset9-ish-select.png)
+    ![](/images/screenshots/mset9/mset9-ish-select.png)
 
-:::
+    :::
 
 1. Type the number corresponding to your console model and version, then tap Return.
     * The screen should change to this:
@@ -60,10 +60,11 @@ In this section, you will prepare the MSET9 exploit by **temporarily** creating 
 1. After reviewing the disclaimer, type `1` again and tap Return to accept it.
     * If you get an error, check the [troubleshooting guide](troubleshooting-mset9), then try again.
 1. If you see the message `Created hacked ID1.`, tap Return to close the MSET9 script.
-    * Your 3DS will appear to have no data / no user-installed apps on HOME Menu. **This is expected.** Your data will be restored at a later step.
+    * Your console will appear to lose most data / no user-installed apps on HOME Menu. **This is expected.** Your data will come back at a later step.
 1. Reinsert your SD card into your console.
 1. Power on your console.
 1. Open Mii Maker.
+    * Ensure that you open Mii Maker, not Mii Plaza. Mii Maker can be identified using the ![Mii Maker](/images/screenshots/mset9/miimaker.png){height="24px" width="24px"} logo.
 1. Wait for your console to reach the [Welcome to Mii Maker](/images/screenshots/mset9/mii-welcome.png) screen, then exit Mii Maker and return to the HOME Menu.
     * You may see [this screen](/images/screenshots/mset9/mii-extdata.png), which indicates the necessary data has been created.
     * If you just reach the [normal](/images/screenshots/mset9/mii-existing.png) Mii Maker screen, then the data already exists. Exit Mii Maker and return to the HOME Menu.

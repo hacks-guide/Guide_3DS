@@ -20,6 +20,12 @@ If you are using an Android device as an SD card adapter for your computer, you 
 
 :::
 
+::: info
+
+If you are using a SteamOS device (e.g. Steam Deck or Steam Machine), you should enter [Desktop Mode](https://help.steampowered.com/en/faqs/view/671A-4453-E8D2-323C) and follow the Linux instructions on this page. Python 3 is already installed on SteamOS, so there is no need to download it.
+
+:::
+
 ## What You Need
 
 * The latest release of [MSET9](https://github.com/hacks-guide/MSET9/releases/latest) (the MSET9 `.zip` file)
@@ -42,19 +48,21 @@ In this section, you will prepare the MSET9 exploit by **temporarily** creating 
 1. Insert your SD card into your computer.
 1. Copy everything from the MSET9 `.zip` to the root of your SD card. If any of the files exist, overwrite them with the new files.
 
-::: info
+    ::: info
 
-![](/images/screenshots/mset9/mset9-root-layout.png)
+    ![](/images/screenshots/mset9/mset9-root-layout.png)
 
-:::
+    :::
+
+    * **Linux only**: Move `MSET9-Linux.desktop` from the SD card to your Desktop folder.
 
 <!--@include: ./_include/mset9-chorus.md -->
 
-::: info
+    ::: info
 
-![](/images/screenshots/mset9/mset9-select.png)
+    ![](/images/screenshots/mset9/mset9-select.png)
 
-:::
+    :::
 
 1. Type the number corresponding to your console model and version, then press Enter.
     * The window should change to this:
@@ -70,10 +78,11 @@ In this section, you will prepare the MSET9 exploit by **temporarily** creating 
 1. After reviewing the disclaimer, type `1` again and press Enter to accept it.
     * If you get an error, check the [troubleshooting guide](troubleshooting-mset9), then try again.
 1. If you see the message `Created hacked ID1.`, press Enter to close the MSET9 script.
-    * Your console will appear to lose most data / no user-installed apps on HOME Menu. **This is expected.** Your data will return at a later step.
+    * Your console will appear to lose most data / no user-installed apps on HOME Menu. **This is expected.** Your data will come back at a later step.
 1. Reinsert your SD card into your console.
 1. Power on your console.
 1. Open Mii Maker.
+    * Ensure that you open Mii Maker, not Mii Plaza. Mii Maker can be identified using the ![Mii Maker](/images/screenshots/mset9/miimaker.png){height="24px" width="24px"} logo.
 1. Wait for your console to reach the [Welcome to Mii Maker](/images/screenshots/mset9/mii-welcome.png) screen, then exit Mii Maker and return to the HOME Menu.
     * You may see [this screen](/images/screenshots/mset9/mii-extdata.png), which indicates the necessary data has been created.
     * If you just reach the [normal](/images/screenshots/mset9/mii-existing.png) Mii Maker screen, then the data already exists. Exit Mii Maker and return to the HOME Menu.

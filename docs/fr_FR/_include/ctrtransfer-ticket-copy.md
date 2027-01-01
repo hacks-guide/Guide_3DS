@@ -1,6 +1,6 @@
 ::: info
 
-Si le script n'a trouvé aucun ticket utilisateur, continuez vers la section suivante.
+Si le script n'a pas trouvé de user tickets, passez jusqu'à l'étape 9 de cette section pour lancer faketik.
 
 :::
 

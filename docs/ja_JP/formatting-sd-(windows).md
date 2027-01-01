@@ -6,56 +6,17 @@
 
 3DSがすでにSDカードを認識している場合は、この操作は必要ありません。
 
-このページはWindowsユーザー向けです。 Windowsをお使いでない場合、[SDカードをフォーマット (Linux)](formatting-sd-\(linux\)) または [SDカードをフォーマット (Mac)](formatting-sd-\(mac\)) をご覧ください。
+::: warning
 
-## What You Need
-
-- **For all SD card sizes**: The latest version of [SD Formatter](https://www.sdcard.org/downloads/formatter/sd-memory-card-formatter-for-windows-download/)
-- **For SD cards 64GB or larger only:** The latest version of [guiformat](http://ridgecrop.co.uk/index.htm?guiformat.htm)
-
-## Instructions
-
-### Section I - SD Card Formatter
-
-1. パソコンにSDカードを入れます
-
-2. SDカードにファイルとフォルダがある場合は、コンピュータ上のフォルダにすべてをコピーしてください
-
-3. Run `SD Card Formatter Setup` (the `.exe` file) in the downloaded `.zip` file with Administrator privileges, then install the program
-
-4. Run `SD Card Formatter` from the Start Menu
-
-5. Select your SD card's drive letter for "Select card"
-
-   ::: danger
-
-   ドライブレターが正しく選択されていることを確認しましょう。正しく選択されていないと、違ったドライブを消してしまう可能性があります。
-
-   :::
-
-6. 「ボリュームラベル」は何でも構いません。
-
-7. 「クイックフォーマット」が選択されていることを確認して下さい。
-
-8. Click "Format"
-
-9. OK をクリックします
-
-10. フォーマットが完了するのを待ちます
-
-11. OK をクリックします
-
-12. Close SD Card Formatter
-
-13. If the SD card is 32GB or smaller and had any files and folders on it before the format, copy everything back from your computer
-
-::: info
-
-You're done formatting your SD card if it's **32GB or smaller.**
+This page is for Windows users only. If you are not on Windows, check out the [Formatting SD (Linux)](formatting-sd-(linux)) or [Formatting SD (Mac)](formatting-sd-(mac)) pages.
 
 :::
 
-### Section II - guiformat (ONLY for 64GB or larger)
+## What You Need
+
+- The latest version of [guiformat](https://nintendohomebrew.com/guiformat)
+
+## Instructions
 
 1. Run `guiformat.exe`
 
@@ -63,7 +24,7 @@ You're done formatting your SD card if it's **32GB or smaller.**
 
    ::: danger
 
-   ドライブレターが正しく選択されていることを確認しましょう。正しく選択されていないと、違ったドライブを消してしまう可能性があります。
+   Make sure you choose the correct drive letter, otherwise you might accidentally erase the wrong drive!
 
    :::
 
@@ -71,19 +32,19 @@ You're done formatting your SD card if it's **32GB or smaller.**
    - If the SD card is 64GB, choose 32768
    - If the SD card is larger than 64GB, choose 65536
 
-4. 「ボリュームラベル」は何でも構いません。
+4. Enter anything for "Volume label"
 
-5. 「クイックフォーマット」が選択されていることを確認して下さい。
+5. Ensure that "Quick Format" is selected
 
 6. Click "Start"
 
-7. OK をクリックします
+7. Click "OK"
 
-8. フォーマットが完了するのを待ちます
+8. Wait for the format to finish
 
-9. 「閉じる」をクリックします
+9. Click "Close"
 
-10. フォーマット前に、SDカードにファイルとフォルダがあった場合は、コンピュータからすべてをコピーして戻して下さい。
+10. If the SD card had any files and folders on it before the format, copy everything back from your computer
 
 ## トラブルシューティング
 

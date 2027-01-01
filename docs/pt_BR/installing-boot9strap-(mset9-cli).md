@@ -10,13 +10,19 @@
 
 ::: warning
 
-Esta página requer um computador rodando Windows, Linux ou macOS. Se você tem um celular/tablet Android ou um Chromebook, siga [Instalando boot9strap (MSET9 Play Store)](installing-boot9strap-\(mset9-play-store\)) em vez disso. Se você tem um iPhone ou iPad, siga [Instalando boot9strap (MSET9 CLI iOS)](installing-boot9strap-\(mset9-cli-ios\)) em vez disso. Se você não tiver acesso a nenhum desses dispositivos, será necessário usar um [método alternativo](https://wiki.hacks.guide/wiki/3DS:Alternate_Exploits).
+Esta página requer um computador rodando Windows, Linux ou macOS. Se você tem um celular/tablet Android ou um Chromebook, siga [Instalando boot9strap (MSET9 Play Store)](installing-boot9strap-(mset9-play-store)) em vez disso. Se você tem um iPhone ou iPad, siga [Instalando boot9strap (MSET9 CLI iOS)](installing-boot9strap-(mset9-cli-ios)) em vez disso. Se você não tiver acesso a nenhum desses dispositivos, será necessário usar um [método alternativo](https://wiki.hacks.guide/wiki/3DS:Alternate_Exploits).
 
 :::
 
 ::: info
 
-Se você estiver usando um dispositivo Android como um adaptador de cartão SD para o seu computador, não será capaz de seguir esta página devido a incompatibilidades com o protocolo de transferência de arquivos do Android (MTP). Se este for o caso, siga [Instalando boot9strap (MSET9 Play Store)](installing-boot9strap-\(mset9-play-store\)) em vez disso.
+Se você estiver usando um dispositivo Android como um adaptador de cartão SD para o seu computador, não será capaz de seguir esta página devido a incompatibilidades com o protocolo de transferência de arquivos do Android (MTP). Se este for o caso, siga [Instalando boot9strap (MSET9 Play Store)](installing-boot9strap-(mset9-play-store)) em vez disso.
+
+:::
+
+::: info
+
+If you are using a SteamOS device (e.g. Steam Deck or Steam Machine), you should enter [Desktop Mode](https://help.steampowered.com/en/faqs/view/671A-4453-E8D2-323C) and follow the Linux instructions on this page. Python 3 is already installed on SteamOS, so there is no need to download it.
 
 :::
 
@@ -48,6 +54,8 @@ Nesta seção, você vai preparar o exploit MSET9 através da criação **tempor
 
    :::
 
+   - **Linux only**: Move `MSET9-Linux.desktop` from the SD card to your Desktop folder.
+
 <!--@include: ./_include/mset9-chorus.md -->
 
 ```
@@ -69,20 +77,31 @@ Nesta seção, você vai preparar o exploit MSET9 através da criação **tempor
    :::
 
    - Certifique-se de que o modelo e a versão mostrados estão corretos
+
 2. Digite `1`, depois pressione Enter para começar o processo de criação de ID1 do MSET9
+
 3. Após ler o aviso, digite `1` novamente e pressione Enter para aceitá-lo
    - Se você receber um erro, verifique o [guia de troubleshooting](troubleshooting-mset9), depois tente novamente
+
 4. Se você ver a mensagem "Created hacked ID1.", pressione Enter para fechar o script MSET9
    - Seu console parecerá que perdeu a maioria dos dados / não há nenhum aplicativo instalado pelo usuário no Menu HOME. **Isto é esperado.** Seus dados voltarão mais tarde
+
 5. Reinsira o cartão SD no seu console
+
 6. Ligue o seu console
+
 7. Abra o Mii Maker
+   - Ensure that you open Mii Maker, not Mii Plaza. Mii Maker can be identified using the ![Mii Maker](/images/screenshots/mset9/miimaker.png){height="24px" width="24px"} logo
+
 8. Espere o seu console chegar a tela de [Bem-vindo do Mii Maker](/images/screenshots/mset9/mii-welcome.png), depois saia do Mii Maker e retorne ao Menu HOME
    - Você verá [esta tela](/images/screenshots/mset9/mii-extdata.png), o que indica que os dados necessários foram criados
    - Se você apenas chegar à [tela normal](/images/screenshots/mset9/mii-existing.png) do Mii Maker, então os dados já existem. Saia do Mi Maker e volte para o Menu HOME
+
 9. Inicie as Configurações do Sistema e navegue para `Gerenciador de Dados` -> `Nintendo 3DS` -> `Software` -> Apagar ([imagem](/images/screenshots/database-reset.jpg))
    - Isso não irá apagar nenhum dos seus dados
+
 10. Desligue seu console apertando o botão POWER e depois toque em Desligar na tela inferior
+
 11. Insira o cartão SD no seu computador
 
 <!--@include: ./_include/mset9-chorus.md -->

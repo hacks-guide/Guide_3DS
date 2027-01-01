@@ -6,56 +6,17 @@ Dit is een extra sectie voor het formatteren van een SD-kaart om deze te doen we
 
 Als de 3DS de SD kaart al herkent, is deze handleiding niet nodig.
 
-Deze pagina is alleen voor windows-gebruikers. Als je geen Windows gebruikt, bekijk dan de [SD formatteren (Linux)](formatting-sd-(linux)) of [SD formatteren (Mac)](formatting-sd-(mac)) pagina's.
+::: warning
 
-## What You Need
-
-- **For all SD card sizes**: The latest version of [SD Formatter](https://www.sdcard.org/downloads/formatter/sd-memory-card-formatter-for-windows-download/)
-- **For SD cards 64GB or larger only:** The latest version of [guiformat](http://ridgecrop.co.uk/index.htm?guiformat.htm)
-
-## Instructions
-
-### Section I - SD Card Formatter
-
-1. Plaats je SD kaart in je computer
-
-2. Als de SD kaart bestanden en mappen erop heeft, kopieer dan alles naar een map op uw computer
-
-3. Voer `SD Card Formatter Setup` uit (het `.exe` bestand) in het gedownloade `.zip` bestand met adminstrator privileges, installeer vervolgens het programma
-
-4. Voer `SD Card Formatter` uit vanuit het Start Menu
-
-5. Selecteer uw SD kaart stationsletter voor "Select card"
-
-   ::: danger
-
-   Zorg ervoor dat je de juiste stationsletter kiest, anders kan je per ongeluk de verkeerde schijf verwijderen!
-
-   :::
-
-6. Voer iets in voor "Volume label"
-
-7. Zorg ervoor dat "Quick Format" is geselecteerd
-
-8. Klik op "Format"
-
-9. Klik op "OK"
-
-10. Wacht tot het formatteren is voltooid
-
-11. Klik op "OK"
-
-12. Sluit SD Card Formatter
-
-13. If the SD card is 32GB or smaller and had any files and folders on it before the format, copy everything back from your computer
-
-::: info
-
-You're done formatting your SD card if it's **32GB or smaller.**
+This page is for Windows users only. If you are not on Windows, check out the [Formatting SD (Linux)](formatting-sd-(linux)) or [Formatting SD (Mac)](formatting-sd-(mac)) pages.
 
 :::
 
-### Section II - guiformat (ONLY for 64GB or larger)
+## What You Need
+
+- The latest version of [guiformat](https://nintendohomebrew.com/guiformat)
+
+## Instructions
 
 1. Run `guiformat.exe`
 
@@ -63,7 +24,7 @@ You're done formatting your SD card if it's **32GB or smaller.**
 
    ::: danger
 
-   Zorg ervoor dat je de juiste stationsletter kiest, anders kan je per ongeluk de verkeerde schijf verwijderen!
+   Make sure you choose the correct drive letter, otherwise you might accidentally erase the wrong drive!
 
    :::
 
@@ -71,19 +32,19 @@ You're done formatting your SD card if it's **32GB or smaller.**
    - If the SD card is 64GB, choose 32768
    - If the SD card is larger than 64GB, choose 65536
 
-4. Voer iets in voor "Volume label"
+4. Enter anything for "Volume label"
 
-5. Zorg ervoor dat "Quick Format" is geselecteerd
+5. Ensure that "Quick Format" is selected
 
 6. Click "Start"
 
-7. Klik op "OK"
+7. Click "OK"
 
-8. Wacht tot het formatteren is voltooid
+8. Wait for the format to finish
 
-9. Klik op "Close"
+9. Click "Close"
 
-10. Als de SD-kaart al bestanden en mappen voor het formatteren bevatte, kopieer dan alles terug van uw computer
+10. If the SD card had any files and folders on it before the format, copy everything back from your computer
 
 ## Probleemoplossing
 

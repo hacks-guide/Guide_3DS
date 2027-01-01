@@ -6,56 +6,17 @@ This is an add-on section for formatting an SD card to work with the 3DS.
 
 If the 3DS already recognizes the SD card, this guide is not required.
 
-Ta strona dotyczy tylko użytkowników systemu Windows. If you are not on Windows, check out the [Formatting SD (Linux)](formatting-sd-\(linux\)) or [Formatting SD (Mac)](formatting-sd-\(mac\)) pages.
+::: warning
 
-## What You Need
-
-- **For all SD card sizes**: The latest version of [SD Formatter](https://www.sdcard.org/downloads/formatter/sd-memory-card-formatter-for-windows-download/)
-- **For SD cards 64GB or larger only:** The latest version of [guiformat](http://ridgecrop.co.uk/index.htm?guiformat.htm)
-
-## Instructions
-
-### Section I - SD Card Formatter
-
-1. Włóż kartę SD do komputera
-
-2. If the SD card has any files and folders on it, copy everything to a folder on your computer
-
-3. Run `SD Card Formatter Setup` (the `.exe` file) in the downloaded `.zip` file with Administrator privileges, then install the program
-
-4. Run `SD Card Formatter` from the Start Menu
-
-5. Select your SD card's drive letter for "Select card"
-
-   ::: danger
-
-   Make sure you choose the correct drive letter, otherwise you might accidentally erase the wrong drive!
-
-   :::
-
-6. Enter anything for "Volume label"
-
-7. Ensure that "Quick Format" is selected
-
-8. Click "Format"
-
-9. Click "OK"
-
-10. Wait for the format to finish
-
-11. Click "OK"
-
-12. Close SD Card Formatter
-
-13. If the SD card is 32GB or smaller and had any files and folders on it before the format, copy everything back from your computer
-
-::: info
-
-You're done formatting your SD card if it's **32GB or smaller.**
+This page is for Windows users only. If you are not on Windows, check out the [Formatting SD (Linux)](formatting-sd-(linux)) or [Formatting SD (Mac)](formatting-sd-(mac)) pages.
 
 :::
 
-### Section II - guiformat (ONLY for 64GB or larger)
+## What You Need
+
+- The latest version of [guiformat](https://nintendohomebrew.com/guiformat)
+
+## Instructions
 
 1. Run `guiformat.exe`
 

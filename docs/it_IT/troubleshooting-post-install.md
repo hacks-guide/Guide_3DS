@@ -12,7 +12,7 @@ I passaggi qui dettagliati generalmente presuppongono che la tua console abbia u
 
 ### Indicatori luminosi di accensione/notifica
 
-:::details La mia console si spegne quando provo ad accenderla, e/o il LED di notifica mostra un colore all'accensione
+:::: details La mia console si spegne quando provo ad accenderla, e/o il LED di notifica mostra un colore all'accensione
 
 C'è un problema con il tuo file `boot.firm`. Se stai usando [boot9strap 1.4](https://github.com/SciresM/boot9strap/releases/tag/1.4), il tuo LED di notifica 3DS potrebbe lampeggiare di un certo colore. Questo colore è usato per diagnosticare problemi riguardanti il tuo file `boot.firm` nella scheda SD o nella memoria interna. Su versioni molto vecchie di boot9strap, la luce blu si spegne quasi subito quando si tenta di accendere la console.
 
@@ -26,7 +26,13 @@ Puoi ottenere un nuovo file `boot.firm` scaricando l'[ultima versione di Luma3DS
 
 Se si sente un "suono scoppiettante", potenzialmente seguito dalla retroilluminazione accendersi per un istante, c'è un problema hardware con la tua console (come un cavo della retroilluminazione disconnesso). Potresti riuscire ad accendere la console tenendola in determinate posizioni.
 
+::: warning
+
+Se all'accensione della console ha iniziato a mostrare un LED di notifica viola o rosso all'improvviso (ovvero non hai modificato il `boot.firm`), potrebbe essere un segno di guasto nell'hardware (la RAM). Puoi controllare eventuali guasti nella RAM seguendo le istruzioni [qui](https://wiki.hacks.guide/wiki/3DS:Hardware_test).
+
 :::
+
+::::
 
 :::details La mia console si blocca con una schermata nera e la luce di accensione rimane blu
 
@@ -80,15 +86,17 @@ I gestori di eccezione ARM11 sono disabilitati, o un custom firware non è insta
 
 :::details Al menu HOME mancano delle applicazioni installate
 
-Questo potrebbe essere causato da vari motivi, ma principalmente perché la scheda SD non viene letta dal sistema.
-Puoi controllare se la tua SD non viene letta tenendo premuto SELECT all'avvio e controllando il testo giallo nella schermata inferiore; se dice "Booted from CTRNAND via B9S", la console si sta avviando dalla memoria interna e non dalla scheda SD.
-Se è questo il caso, prova a seguire i seguenti passaggi, indicati dal più semplice al più complesso:
+Potrebbero esserci diverse cause: molto probabilmente la scheda SD non sta venendo letta, hai provato a eliminare un'applicazione dalle Impostazioni della console o il database dei titoli è corrotto.
+
+Puoi controllare se la tua SD non viene letta tenendo premuto SELECT all'avvio e controllando il testo giallo nella schermata inferiore; se dice "Booted from CTRNAND via B9S", la console si sta avviando dalla memoria interna e non dalla scheda SD. Se è questo il caso, prova a seguire i seguenti passaggi, indicati dal più semplice al più complesso:
 
 1. Spegni la tua console, rimuovi la scheda SD, reinseriscila, quindi accendi la tua console
 2. Spegni la console, rimuovi la scheda SD, inseriscila sul tuo computer, scarica l'ultima versione di [Luma3DS](https://github. om/LumaTeam/Luma3DS/releases/latest), estrai il file `boot.firm` dall'archivio `Luma3DS.zip` e posizionalo nella directory principale della tua scheda SD (sostituendo qualunque file preesistente)
 3. Spegni la console, rimuovi la scheda SD, inseriscila sul tuo computer e formatta la scheda SD secondo il sistema operativo del computer: [Windows](formatting-sd-(windows)), [macOS](formatting-sd-(mac)), [Linux](formatting-sd-(linux)) _(questo cancellerà i dati della tua scheda SD)_
 4. Verifica la presenza di eventuali errori nella tua scheda SD seguendo la guida corretta per il sistema operativo del tuo computer: [Windows](h2testw-(windows)), [Linux](f3-(linux)), [macOS](f3xswift-(mac)). Se la tua scheda SD è contrassegnata come difettosa, allora dovrai sostituirla
 5. Lo slot della tua scheda SD potrebbe essere rotto. Entra nel [canale Discord di Nintendo Homebrew](https://discord.gg/MWxPgEp) per chiedere assistenza
+
+Se invece vedi "Booted from SD via B9S", la console sta leggendo la scheda SD, quindi i problemi del menu HOME sono probabilmente causati da qualcos'altro. Per maggiori informazioni, segui questa [pagina wiki](https://wiki.hacks.guide/wiki/3DS:Missing_Titles).
 
 :::
 
