@@ -3,7 +3,7 @@
 1. If you are prompted to fix the RTC date&time, press `A` to do so, then set the date and time, then press `A` to continue.
     * Note that, if you had to fix the RTC date and time, you will have to fix the time in the System Settings as well after this guide.
 1. Press `HOME` to bring up the action menu.
-1. Select `Scripts...`
+1. Select `Scripts...`.
 1. Select `ctrtransfer`.
 1. Select your downloaded CTRTransfer image.
     * The script will calculate the hash of your image to make sure it's valid.
