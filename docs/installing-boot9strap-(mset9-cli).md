@@ -20,6 +20,12 @@ If you are using an Android device as an SD card adapter for your computer, you 
 
 :::
 
+::: info
+
+If you are using a SteamOS device (e.g. Steam Deck or Steam Machine), you should enter [Desktop Mode](https://help.steampowered.com/en/faqs/view/671A-4453-E8D2-323C) and follow the Linux instructions on this page. Python 3 is already installed on SteamOS, so there is no need to download it.
+
+:::
+
 ## What You Need
 
 * The latest release of [MSET9](https://github.com/hacks-guide/MSET9/releases/latest) (the MSET9 `.zip` file)
@@ -48,6 +54,8 @@ In this section, you will prepare the MSET9 exploit by **temporarily** creating 
 
     :::
 
+    + **Linux only**: Move `MSET9-Linux.desktop` from the SD card to your Desktop folder.
+
 <!--@include: ./_include/mset9-chorus.md -->
     ::: info
 
@@ -73,6 +81,9 @@ In this section, you will prepare the MSET9 exploit by **temporarily** creating 
 1. Reinsert your SD card into your console
 1. Power on your console
 1. Open Mii Maker
+    + Ensure that you open Mii Maker, not Mii Plaza. Mii Maker can be identified using the ![Mii Maker](/images/screenshots/mset9/miimaker.png){height="24px" width="24px"} logo
+
+
 1. Wait for your console to reach the [Welcome to Mii Maker](/images/screenshots/mset9/mii-welcome.png) screen, then exit Mii Maker and return to the HOME Menu
     + You may see [this screen](/images/screenshots/mset9/mii-extdata.png), which indicates the necessary data has been created
     + If you just reach the [normal](/images/screenshots/mset9/mii-existing.png) Mii Maker screen, then the data already exists. Exit Mii Maker and return to the HOME Menu

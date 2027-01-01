@@ -12,7 +12,7 @@ Az itt leírt lépések általában feltételezik, hogy a konzolod modern egyedi
 
 ### Táp/értesítő LED fény indikátorok
 
-:::details A konzolom kikapcsol, ha megpróbálom bekapcsolni és/vagy az értesítő LED egy színt mutat bootoláskor
+:::: details A konzolom kikapcsol, ha megpróbálom bekapcsolni és/vagy az értesítő LED egy színt mutat bootoláskor
 
 Probléma van az `boot.firm` fájloddal. Ha [boot9strap 1.4](https://github.com/SciresM/boot9strap/releases/tag/1.4)-et futtatsz, akkor a 3DS-ed értestő LED-je egy adott sznt villogtat. Ez a szín a `boot.firm` problémák diagnosztizálását segíti az SD kártyán vagy a belső memóriában. Régebbi boot9strap verziókon a kék fény azonnal kikapcsol, ha megpróbálod bekapcsolni a konzolt.
 
@@ -26,7 +26,13 @@ Beszerezhetsz `boot.firm` fájlt a [Luma3DS legfrissebb kiadásának letöltés�
 
 Ha hallod a "pattanó hangot", ami potenciálisan a háttérvilágítás bekapcsolását kíséri a másodperc egy részéig, akkor hardver problémád van a konzoloddal (mint például lecsatlakozott háttérvilágítás kábel). Lehetséges, hogy be tudod kapcsolni a konzolodat megfelelő szögben tartva.
 
+::: warning
+
+Ha a konzolod indításkor hirtelen magenta vagy piros jelzőfényt kezdett mutatni (például nem végeztél semmilyen módosítást a `boot.firm` fájlban), ez hardveres (RAM) meghibásodásra utalhat. A RAM-hiba ellenőrzéséhez kövesd az [itt](https://wiki.hacks.guide/wiki/3DS:Hardware_test) található utasításokat.
+
 :::
+
+::::
 
 :::details A konzolom fekete képernyőn ragad, a kék power led bekapcsolva marad
 
@@ -80,15 +86,17 @@ Az ARM11 kivételkezelők tiltva, vagy az egyedi firmware nincs telepítve. Pró
 
 :::details A HOME Menüből hiányoznak telepített alkalmazások
 
-Ez különböző okokból is előfordulhat, de leginkább azért, mert az SD kártyád nem került beolvasásra a rendszer által.
-Ellenőrizheted, hogy az SD kártyád olvasásra kerül-e a SELECT gomb nyomva tartásával bootoláskor, és az alsó képernyőn megjelenő sárga szöveg ellenőrzésével; ha azt mondja, hogy "Booted from CTRNAND via B9S", akkor a konzolod a belső memóriáról bootolt, nem az SD kártyáról.
-Ha ez a helyzet, próbáld meg a lépéseket alább, ami a legkönnyebbtől a legnehezebbig került felsorolásra:
+Ennek több oka is lehet: valószínűleg az SD-kártyát nem sikerült beolvasni, nemrég megpróbáltál egy alkalmazást törölni a System Settings-ből, vagy a title adatbázis megsérült.
+
+Ellenőrizheted, hogy az SD kártyád olvasásra kerül-e a SELECT gomb nyomva tartásával bootoláskor, és az alsó képernyőn megjelenő sárga szöveg ellenőrzésével; ha azt mondja, hogy "Booted from CTRNAND via B9S", akkor a konzolod a belső memóriáról bootolt, nem az SD kártyáról. Ha ez a helyzet, próbáld meg a lépéseket alább, ami a legkönnyebbtől a legnehezebbig került felsorolásra:
 
 1. Kapcsold ki a konzolod, vedd ki majd tedd vissz az SD kártyát, majd kapcsold be újra a konzolod
 2. Kapcsold ki a konzolod, távolítsd el az SD kártyád, majd csatlakoztasd a számítógépedhez. Töltsd le a legutolsó kiadását az [Luma3DS](https://github.com/LumaTeam/Luma3DS/releases/latest)-nek és csomagold ki a `Luma3DS.zip` fájlból a `boot.firm` fájlt, majd rakd az SD kártyád gyökerébe (felülírva bármilyen létező fájlt)
 3. Kapcsold ki a konzolod, távolítsd el az SD kártyát, csatlakoztasd a számítógépedhez és formázd újra az SD kártyád az operációs rendszerednek megfelelően: [Windows](formatting-sd-(windows)), [macOS](formatting-sd-(mac)), [Linux](formatting-sd-(linux)) _(ez törölni fogja az SD kártya adatait)_
 4. Teszteld az SD kártyádat hibákra az operációs rendszerednek megfelelő útmutató szerint haladva: [Windows](h2testw-(windows)), [Linux](f3-(linux)), [macOS](f3xswift-(mac)). Ha az SD kártyád hibásnak jelölt, cserélned kell az SD kártyádat
 5. Az SD kártya foglalatod is lehet hibás. Csatlakozz a [Nintendo Homebrew-hoz Discord-on](https://discord.gg/MWxPgEp) további segítségért
+
+Ha viszont a „Booted from SD via B9S” feliratot látod, akkor a konzolod beolvassa az SD-kártyát, és a HOME menüvel kapcsolatos problémáid valószínűleg más okból erednek. További információkért tekintsd meg ezt a [wiki oldalt](https://wiki.hacks.guide/wiki/3DS:Missing_Titles).
 
 :::
 

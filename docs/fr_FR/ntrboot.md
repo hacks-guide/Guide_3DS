@@ -31,7 +31,7 @@ Si vous avez un DSpico, vous devrez le flasher avec un firmware compatible avec 
   - Le lecteur devrait se déconnecter automatiquement après quelques secondes
 - **Après que le lecteur se soit déconnecté**, déconnectez le DSpico de votre ordinateur et réinsérez la carte microSD
   - Le firmware hybride a été flashé avec succès
-    :::
+:::
 
 ::: tip
 

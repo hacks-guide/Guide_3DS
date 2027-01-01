@@ -31,7 +31,7 @@ Ha DSpico-d van, flashelned kell egy ntrboot-kompatibilis firmware-rel. Ezt kell
   - A meghajtónak le kell csatlakoznia ez után pár másodperccel
 - **Miután a meghajtó lecsatlakoztatta magát**, húzd ki a DSpico-t a számítógépedből, és helyezd bele újra a microSD kártyát
   - A hibrid firmware sikeresen flashelve
-    :::
+:::
 
 ::: tip
 

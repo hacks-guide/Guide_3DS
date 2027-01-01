@@ -32,7 +32,7 @@ Este guia funciona com todos os consoles de varejo da família de consoles do Ni
 
 :::
 
-Na maioria dos casos você pode seguir este guia desde que você consiga baixar arquivos da internet e copiá-los para seu cartão SD. Isso inclui a maioria dos dispositivos eletrônicos de consumidor, como computadores executando Windows, macOS, Linux e chromeOS (Chromebooks), bem como telefones e tablets executando Android e iOS. Dependendo do seu dispositivo eletrônico, talvez seja necessário comprar um adaptador de cartão SD para permitir que ele leia seu cartão SD.
+Na maioria dos casos você pode seguir este guia desde que você consiga baixar arquivos da internet e copiá-los para seu cartão SD. This includes most consumer electronic devices, such as computers running Windows, macOS, Linux (including SteamOS), and ChromeOS (Chromebooks), as well as phones and tablets running Android and iOS. Dependendo do seu dispositivo eletrônico, talvez seja necessário comprar um adaptador de cartão SD para permitir que ele leia seu cartão SD.
 
 ::::
 
@@ -48,16 +48,17 @@ O local de inserção do cartão SD e tipo de cartão SD aceito dependem do mode
 
 Seu cartão (micro)SD deve estar de acordo com os seguintes requisitos:
 
-- **Marca**: Qualquer marca de nome (SanDisk, Samsung, Kingston, Lexar, PNY, etc.)
+- **Brand**: Any name brand (Samsung, Kingston, Lexar, etc.)
   - Cuidado com cartões SD falsos ou ilegítimos (por exemplo, Memory SD, PRO PLUS, SanDian, Extreme Pro), particularmente aqueles comprados de mercados online como AliExpress. Veja [aqui](https://www.flashcarts.net/microsd-fakes) um guia sobre como identificar cartões SD falsos. Usar um cartão SD falso ou ilegítimo muito provavelmente resultará em coisas que não funcionam, ou até mesmo em **perda de dados**!
+  - **SanDisk** SD cards are currently not recommended for new purchases due to ongoing quality concerns, but are still preferable to fake SD cards.
 - **Capacidade**: entre 2GB e 128GB (inclusivo)
   - Estes cartões serão rotulados como SD (<=2GB), SDHC (4GB-32GB) ou SDXC (64GB+)
   - Cartões menores que 2GB são insuficientes devido ao tamanho mínimo de um dump da NAND (cerca de 1GB), que é feito no final deste guia como uma medida de segurança
   - Cartões de 200GB ou maiores ainda funcionarão, mas não são recomendados devido a possíveis problemas com gráficos em DS/GBA e temas personalizados
 - **Velocidade**: Qualquer
-  - Atualmente, os cartões mais baratos no mercado são os **Classe 10** (por exemplo, SanDisk Ultra). Cartões mais rápidos são aceitáveis, mas o 3DS não pode aproveitar suas velocidades
+  - Currently, the cheapest cards on the market are **Class 10** (e.g. Samsung Evo). Cartões mais rápidos são aceitáveis, mas o 3DS não pode aproveitar suas velocidades
 - **Formato**: FAT32 com MBR
-  - Cartões que são 32GB ou menores já devem estar formatados dessa forma, enquanto cartões SD maiores terão de ser formatados manualmente: [Windows](formatting-sd-(windows)), [macOS](formatting-sd-(mac)), [Linux](formatting-sd-(linux))
+  - Cards that are 32GB or smaller should already be formatted in this way, while larger SD cards will have to be manually formatted: [Windows](formatting-sd-(windows)), [macOS](formatting-sd-(mac)), [Linux](formatting-sd-(linux)), [Linux (KDE)](formatting-sd-(kde))
 
 Para consoles que usam um cartão SD de tamanho comum, um cartão microSD em um adaptador de cartão SD funcionará de forma idêntica.
 

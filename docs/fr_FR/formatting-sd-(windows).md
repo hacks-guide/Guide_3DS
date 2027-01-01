@@ -6,21 +6,25 @@ Ceci est une section complémentaire sur comment formater la carte SD afin qu'el
 
 Si votre carte SD est déjà reconnue par la 3DS, cette section est facultative.
 
-Cette section est dédiée aux utilisateurs de Windows uniquement. Si vous n'utilisez pas Windows, jetez un œil aux pages [Formater la SD (Linux)](formatting-sd-(linux)) ou [Formater la SD (Mac)](formatting-sd-(mac)).
+::: warning
+
+Cette page est seulement pour les utilisateurs de Windows. Si vous n'utilisez pas Windows, consultez les pages [Formater la SD (Linux)](formatting-sd-(linux)) ou [Formater la SD (Mac)](formatting-sd-(mac)).
+
+:::
 
 ## Ce dont vous avez besoin
 
-- The latest version of [guiformat](https://nintendohomebrew.com/guiformat)
+- La dernière version de [guiformat](https://nintendohomebrew.com/guiformat)
 
 ## Instructions
 
-1. Lancez `guiformat.exe`
+1. Exécutez `guiformat.exe`
 
 2. Sélectionnez la lettre de lecteur de votre carte SD dans le champ "Drive"
 
    ::: danger
 
-   Assurez-vous de choisir la bonne lettre de lecteur, sinon vous risquez d'effacer accidentellement le mauvais lecteur !
+   Assurez-vous d'avoir choisi la bonne lettre de lecteur, sinon vous pourriez effacer accidentellement le mauvais lecteur !
 
    :::
 
@@ -38,9 +42,9 @@ Cette section est dédiée aux utilisateurs de Windows uniquement. Si vous n'uti
 
 8. Attendez que le formatage se termine
 
-9. Cliquez sur "Close"
+9. Cliquez sur "Fermer"
 
-10. Si la carte SD contenait des fichiers et dossiers avant le formatage, copiez-les sur la carte SD depuis votre ordinateur
+10. Si la carte SD contenait des fichiers et dossiers avant le formatage, recopiez-les sur la carte SD depuis votre ordinateur
 
 ## Dépannage
 
@@ -51,5 +55,5 @@ Cette section est dédiée aux utilisateurs de Windows uniquement. Si vous n'uti
 - guiformat affiche l'erreur "GetLastError()=1117"
   - L'interrupteur de protection en écriture de votre carte SD pourrait être [activé](/images/sdlock.png). L'interrupteur doit être mis en position haute pour autoriser l'écriture sur la carte SD (dont le formatage).
 
-- La carte SD reste non détectée par la console ou affiche toujours la mauvaise capacité après le formatage
-  - Votre carte SD est peut-être partitionnée ou possède de l'espace non alloué. Suivez les instructions [ici](https://wiki.hacks.guide/wiki/SD_Clean/Windows) pour reformater votre carte SD.
+- La carte SD reste non reconnue par la console ou continue d'afficher la mauvaise capacité après le formatage
+  - Votre carte SD pourrait être partitionnée ou avoir de l'espace non alloué. Suivez les instructions [ici](https://wiki.hacks.guide/wiki/SD_Clean/Windows) pour reformater votre carte SD.
