@@ -21,9 +21,15 @@ The steps below can be attempted in any order, but are listed from easiest to ha
 
 :::
 
+::: details The payload is invalid or corrupted.
+
+The file `x_finalize_helper.firm` is corrupted or unreadable. [Re-download it](https://github.com/hacks-guide/finalize/releases/latest/download/x_finalize_helper.firm) and copy it to the `luma/payloads` folder on the SD card, replacing any copy, then try again. If the issue still persists, your SD card could be faulty or illegitimate.
+
+:::
+
 ::: details Error #22: finalize.romfs is invalid
 
-The file `finalize.romfs` is corrupt or unreadable. [Re-download it](https://github.com/hacks-guide/finalize/releases/latest/download/finalize.romfs) and copy it to the root of the SD card, replacing any existing copy, then try again.
+The file `finalize.romfs` is corrupt or unreadable. [Re-download it](https://github.com/hacks-guide/finalize/releases/latest/download/finalize.romfs) and copy it to the root of the SD card, replacing any existing copy, then try again. If the issue still persists, your SD card could be faulty or illegitimate.
 
 
 :::
