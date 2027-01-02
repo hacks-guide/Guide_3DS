@@ -40,7 +40,7 @@ The file `arm11code.bin` is missing or misplaced. Make sure to copy the files of
 
 ::::
 
-::: details An exception occured or "DLL_HEAP_INFORMATION" when pressing GO! GO!
+::: details An exception occurred or "DLL_HEAP_INFORMATION" when pressing GO! GO!
 
 This likely indicates that you already have custom firmware. You should [check for CFW](checking-for-cfw).
 
